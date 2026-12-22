@@ -1,1 +1,178 @@
-{}
+{
+  "/images/friends-phone-dark.jpg": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/friends-phone-dark.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/friends-phone-dark.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/friends-phone-dark.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/friends-phone-dark.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/friends-phone-dark.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/friends-phone-dark.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/hand-typing-code.jpg": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/hand-typing-code.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/hand-typing-code.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/home-hero.png": {
+    "width": 1880,
+    "height": 1058,
+    "variants": [
+      {
+        "src": "/images/derived/home-hero.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/home-hero.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/home-hero.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/home-hero.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/home-hero.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/home-hero.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/phone-night-list.jpg": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/phone-night-list.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/phone-night-list.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/redeem-phone-hand.jpg": {
+    "width": 1733,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/redeem-phone-hand.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/redeem-phone-hand.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/redeem-phone-hand.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/redeem-phone-hand.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/redeem-phone-hand.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/redeem-phone-hand.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/site-atmosphere.png": {
+    "width": 1880,
+    "height": 1253,
+    "variants": [
+      {
+        "src": "/images/derived/site-atmosphere.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/site-atmosphere.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/site-atmosphere.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/site-atmosphere.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/site-atmosphere.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/site-atmosphere.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  }
+}

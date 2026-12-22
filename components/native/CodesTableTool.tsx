@@ -5,7 +5,7 @@ import type { UiStrings } from "@/lib/ui-strings";
 import { formatMessage } from "@/lib/ui-strings";
 import { renderInline } from "./RichText";
 
-type Row = { cells: string[]; status?: string };
+type Row = { cells: string[]; status?: string; sourceUrl?: string };
 type StatusKey = "all" | "working" | "expired" | "unconfirmed";
 
 const MAX_QUERY = 64;

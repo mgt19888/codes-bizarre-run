@@ -15,14 +15,16 @@ export function ContactPage({ content, config }: Props) {
     <>
       <SiteHeader config={config} currentPath="/contact/" />
       <main id="main" className="page-main">
-        <article className="wrap">
+        <div className="wrap">
           <div className="contact-head">
             <h1>{content.h1}</h1>
             {content.heroText ? <RichText text={content.heroText} className="lead" /> : null}
           </div>
           <div className="contact-layout">
-            <ContactForm t={t} />
-            <div className="contact-info prose">
+            <div id="contact-form">
+              <ContactForm t={t} />
+            </div>
+            <div className="contact-info">
               {sections.map((section) => (
                 <section className="contact-section" id={section.id} key={section.id}>
                   <h2>{section.title}</h2>
@@ -32,11 +34,11 @@ export function ContactPage({ content, config }: Props) {
             </div>
           </div>
           <div className="closing">
-            <a className="ss-primary" href="/">
+            <a className="closing-link" href="/">
               {t.backToCodes}
             </a>
           </div>
-    </article>
+        </div>
       </main>
       <SiteFooter config={config} currentPath="/contact/" />
     </>

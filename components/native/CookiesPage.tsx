@@ -20,16 +20,6 @@ export function CookiesPage({ content, config }: Props) {
             {content.heroText ? <RichText text={content.heroText} className="lead" /> : null}
           </div>
           <div className="legal-layout">
-            <aside className="toc" aria-label={t.tocLabel}>
-              <h2>{t.tocLabel}</h2>
-              <ul>
-                {sections.map((section) => (
-                  <li key={section.id}>
-                    <a href={`#${section.id}`}>{section.title}</a>
-                  </li>
-                ))}
-              </ul>
-            </aside>
             <article className="legal-article cookies-article">
               {sections.map((section) => (
                 <section id={section.id} key={section.id}>
@@ -38,7 +28,7 @@ export function CookiesPage({ content, config }: Props) {
                 </section>
               ))}
               <div className="closing">
-                <a className="ss-primary" href="/">
+                <a className="closing-link" href="/">
                   {t.backToCodes}
                 </a>
               </div>
