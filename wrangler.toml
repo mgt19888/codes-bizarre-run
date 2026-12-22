@@ -21,6 +21,12 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-98791823-2c6-codes-bizarre-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_98791823-2c6"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "codes-bizarre-run-db"
+database_id = "c4fa2f2b-3802-42cd-a048-e7e58ddc6f1a"
 
 [env.preview]
 name = "codes-bizarre-run-preview"
@@ -41,6 +47,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-98791823-2c6-codes-bizarre-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_98791823-2c6"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "codes-bizarre-run-preview-db"
+database_id = "d569f27f-76d2-400f-a937-4ac05166b689"
 
 [env.production]
 name = "codes-bizarre-run"
@@ -59,5 +71,11 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-98791823-2c6-codes-bizarre-r.shipsite-preview.dev"
+NEXT_PUBLIC_SITE_URL = "https://codes-bizarre-run.mgt19888.workers.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_98791823-2c6"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "codes-bizarre-run-db"
+database_id = "c4fa2f2b-3802-42cd-a048-e7e58ddc6f1a"

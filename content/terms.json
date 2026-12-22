@@ -1,56 +1,60 @@
 {
-  "title": "Terms of Use — Codes Bizarre Run",
-  "description": "The rules for using Codes Bizarre Run: an independent, unofficial reference for A Bizarre Run codes, with no affiliation to the game's developer.",
-  "h1": "Terms of Use",
-  "heroText": "Codes Bizarre Run is an independent, unofficial fan reference for the Roblox game A Bizarre Run. These terms cover what this site is, what a code list entry means, and how to use the site fairly.",
-  "ctas": [
-    {
-      "label": "See the working code list",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "Read the privacy policy",
-      "href": "/privacy/",
-      "primary": false
-    }
-  ],
+  "title": "Terms of Service — Codes Bizarre Run",
+  "description": "Terms of Service for Codes Bizarre Run: data practices, commitments, and how to reach the operator.",
+  "h1": "Terms of Service",
+  "heroText": "This page states the terms of service for Codes Bizarre Run. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "terms",
-      "title": "Terms of use",
-      "body": "By using Codes Bizarre Run you agree to these terms. They describe the site as it is and the limits of what its code list can tell you.",
-      "items": [
-        {
-          "title": "Fair use",
-          "body": "You may read the [main code page](/), link to the site, and quote it with attribution. You may not copy the whole code database into another site or resell its content as your own."
-        }
-      ]
+      "id": "acceptable-use",
+      "title": "Acceptable Use",
+      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
     },
     {
-      "id": "changes",
-      "title": "Changes and contact",
-      "body": "These terms may be updated as the site changes. A question about them, or a wrong code in the list, can be sent through the form on the [contact page](/contact/)."
+      "id": "warranty-boundary",
+      "title": "Warranty Boundary",
+      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+    },
+    {
+      "id": "termination",
+      "title": "Termination",
+      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "terms",
+      "title": "Terms",
+      "body": "By using Codes Bizarre Run you agree to these terms. If you do not agree, please stop using the site. The site is free to use and needs no account; you can stop using it at any time without telling anyone."
+    },
+    {
+      "id": "your-content",
+      "title": "Your Content",
+      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Intellectual Property",
+      "body": "The site's text, design, code and images belong to the operator of Codes Bizarre Run or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes To These Terms",
+      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Terms of Use — Codes Bizarre Run",
-    "url": "https://site.example/terms/",
-    "author": {
-      "@type": "Organization",
-      "name": "Codes Bizarre Run"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Codes Bizarre Run"
-    },
-    "dateModified": "2026-12-22",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Codes Bizarre Run",
-      "url": "https://site.example/"
-    }
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "dateModified": "2026-12-22"
   }
 }

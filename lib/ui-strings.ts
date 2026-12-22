@@ -12,13 +12,82 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  skipToContent: "Skip to content",
+  menuLabel: "Menu",
+  navLabel: "Main",
+  contactNav: "Contact",
+  tocLabel: "On this page",
+  faqTitle: "Frequently asked questions",
+  homeLabel: "Codes Bizarre Run home",
+  footerLabel: "Site footer",
+  footerNote: "Unofficial fan site. Not affiliated with the game's developer.",
+  brandName: "Codes Bizarre Run",
+  brandMark: "CBR",
+
+  // Home: the code table tool
+  toolLabel: "A Bizarre Run codes — live status",
+  toolTitle: "A Bizarre Run codes — live status",
+  toolIntro: "This is the whole list right now.",
+  searchLabel: "Search codes",
+  searchPlaceholder: "Code text or status",
+  statusLabel: "Status",
+  statusAll: "All statuses",
+  statusWorking: "Working",
+  statusExpired: "Expired",
+  statusUnconfirmed: "Unconfirmed",
+  colCode: "Code",
+  colStatus: "Status",
+  colReward: "What it gives",
+  colChecked: "Last checked",
+  colSource: "Source",
+  emptyNoMatch: "No codes match that search or status.",
+  emptyNoRows: "No codes are published yet.",
+  searchTooLong: "Search is limited to 64 characters.",
+  searchLimitHint: "Search is limited to 64 characters.",
+  rowCountOne: "1 code",
+  rowCountMany: "{count} codes",
+  checkedPrefix: "Last checked",
+  codesLoaded: "{shown} of {total} codes shown",
+  sourceLink: "Source",
+  copyCode: "Copy code",
+  copied: "Copied",
+  copyLabel: "Copy {code}",
+  loadError: "The code list could not be read. Reload the page to try again.",
+  clearSearch: "Clear search",
+
+  // Home: status legend, steps, sources
+  legendLabel: "Code status legend",
+  stepsLabel: "How to redeem a code",
+  stepNumber: "Step {n}",
+  sourceOpens: "Opens in a new tab",
+
+  // Contact form
+  contactFormLabel: "Contact form",
+  contactNameLabel: "Your name (optional)",
+  contactEmailLabel: "Your email",
+  contactEmailHint: "So we can reply to you.",
+  contactMessageLabel: "Your message",
+  contactMessagePlaceholder: "Which code, and what happened when you redeemed it?",
+  contactSubmit: "Send message",
+  contactSending: "Sending…",
+  contactSent: "Thanks — your message was stored and we will read it.",
+  contactFailed: "Your message could not be sent. Please try again in a moment.",
+  contactInvalidEmail: "Enter an email address we can reply to.",
+  contactMissingMessage: "Write a message first.",
+  contactMessageTooLong: "Keep the message under 2000 characters.",
+  contactRequired: "Required",
+
+  // Privacy / terms / cookies
+  backToCodes: "Back to the code list",
+  updatedLabel: "Last updated",
+
+  // Generic
+  externalLink: "Opens in a new tab",
+  close: "Close",
+  notNow: "Not now",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
