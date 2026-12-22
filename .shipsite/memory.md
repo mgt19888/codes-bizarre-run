@@ -11,7 +11,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-12-22 · In components/native/HomePage.tsx, never filter a frozen content/home.json section out of rendering: every section id must exist as a rendered anchor in the HTML. #about lives on the hero section (the about section carri — why: Post-launch QA flagged missing rendered anchors #about and #codes-directory because the hero carried no section id and codes-directory was filtered out of rest, so visitors could not reach those frozen sections. (from run_59dfd9fb-e32)
 
 ## Product decisions
 - 2026-12-22 · 首页首屏仍是「一行 H1 + 深藏青记分牌面板工具」，工具内没有主操作按钮：码表用 dataset-query 输入即筛选，无需开始按钮；短答案、核对步骤、状态释义、兑换步骤、来源、FAQ 全部在面板下方，按冻结文案原文排版。 — why: 冻结文案首页没有按钮文字，新增按钮会与文案冲突；码表查询是输入即筛选，one-path 的主操作在这里是筛选框本身。 (from run_158ec9f7-8bf-design)

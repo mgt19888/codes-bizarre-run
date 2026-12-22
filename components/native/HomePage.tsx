@@ -56,19 +56,22 @@ export function HomePage({ content, config }: Props) {
   const sections = content.sections ?? [];
   const codeSection = sections.find((s) => s.id === "codes-table") ?? sections.find((s) => s.table);
   const table = codeSection?.table;
-  const rest = sections.filter((s) => s !== codeSection && s.id !== "codes-directory");
+  const rest = sections.filter((s) => s !== codeSection);
   const lastCheckedAt = table?.lastCheckedAt;
+  // The frozen copy keeps the table inside the `about` section, so the hero
+  // carries that section's own id and the panel keeps the #codes-table target.
+  const heroSectionId = codeSection?.id ?? "codes-table";
 
   return (
     <>
       <SiteHeader config={config} currentPath="/" />
       <main id="main" className="page-main">
         <div className="wrap">
-          <section className="home-hero" id="codes-table" aria-labelledby="home-title">
+          <section className="home-hero" id={heroSectionId} aria-labelledby="home-title">
             <h1 id="home-title" className="hero-title">
               {content.h1}
             </h1>
-            <div className="scoreboard">
+            <div className="scoreboard" id={heroSectionId === "codes-table" ? undefined : "codes-table"}>
               {codeSection ? (
                 <div className="scoreboard-head">
                   <h2 className="scoreboard-title">{codeSection.title}</h2>
