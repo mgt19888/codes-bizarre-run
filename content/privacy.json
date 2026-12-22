@@ -5,7 +5,7 @@
   "heroText": "Codes Bizarre Run is a static reference page for A Bizarre Run codes. There is no account and there is no profile: you read the code table and the redeem steps as an anonymous visitor, and the only thing you can send is a message.",
   "ctas": [
     {
-      "label": "Read the terms of use",
+      "label": "Read the terms of service",
       "href": "/terms/",
       "primary": false
     }
@@ -14,7 +14,7 @@
     {
       "id": "privacy",
       "title": "What the site keeps",
-      "body": "This policy covers the data the site holds, and it is short because the list is short. Read the [terms of use](/terms/) beside it; the two together are the whole agreement.",
+      "body": "This policy covers the data the site holds, and it is short because the list is short. Read the [terms of service](/terms/) beside it; the two together are the whole agreement.",
       "items": [
         {
           "title": "What you give the site",

@@ -13,7 +13,7 @@
   "sections": [
     {
       "id": "cookies",
-      "title": "Cookie policy",
+      "title": "About this policy",
       "body": "This page is a plain-English cookie policy for Codes Bizarre Run. It covers the site itself and does not speak for Roblox or the game.",
       "items": [
         {
@@ -37,7 +37,7 @@
     {
       "id": "asking",
       "title": "Asking about cookies",
-      "body": "Anything this page does not cover can be sent through the form on the [contact page](/contact/). The [privacy policy](/privacy/) lists what the site collects, and the [terms of use](/terms/) set out how the site may be used."
+      "body": "Anything this page does not cover can be sent through the form on the [contact page](/contact/). The [privacy policy](/privacy/) lists what the site collects, and the [terms of service](/terms/) set out how the site may be used."
     }
   ],
   "faq": [

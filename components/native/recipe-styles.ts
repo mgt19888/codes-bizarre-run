@@ -268,5 +268,17 @@ kbd{background:var(--surface-2);border:2px solid var(--line);border-radius:4px;p
   text-decoration: none;
 }
 .scoreboard .table-scroll { background: transparent; box-shadow: none; }
+.cookies-article .point-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact-info .point-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact-info .point-card:last-child{grid-column:1/-1}
+@media (max-width:720px){
+  .contact-head{padding:18px 0 4px}
+  .contact-head h1{font-size:clamp(1.9rem,7vw,2.4rem)}
+  .contact-layout{padding:12px 0 0;gap:20px}
+  .contact-head .lead{font-size:16px;line-height:1.5;margin-top:10px}
+  .contact-form{padding:16px}
+  .cookies-article .point-grid,.contact-info .point-grid{grid-template-columns:1fr}
+  .contact-info .point-card:last-child{grid-column:auto}
+}
 
 `;

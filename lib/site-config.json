@@ -6,503 +6,247 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "A Bizarre Run Codes — Working Codes & Last Checked Dates",
-    "description": "Track working A Bizarre Run codes with a last-checked date and a source you can open. Redeem steps, in-game rewards and Stands in one place. Unofficial fan site.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Codes",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "4ab4c3644ddfc5b2c9d78cde745fd3cd25365fafd8b16d64f10d1c603cc4453a",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:a9c9109136ca828dd375653d9224fd15bf49b15f3c3d5587f8fabbfa7e1864cb",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-22"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Codes Bizarre Run — Report a Wrong Code",
-    "description": "Report an A Bizarre Run code that no longer works, send a missing one, or ask about privacy. Message the site through the form on this page.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2c6e801a49819bad16605e19115e333ac465cf0112670e51ea5b8ea9d67688e5",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4a9bd3a0ac84ccdb6d1bd8383a5a3e53b66d89e173950c86ed08bf83652aeb28",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-22"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Codes Bizarre Run",
-    "description": "What Codes Bizarre Run keeps and what it never asks for, how reader counts work, and how to reach the owner about your data.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6a9f405c39429f629a73b6172e8b85be0c12003e8f3428861e82b2b40d85f3b3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c98462c3727795bc6235b723e58c18195674793e12a73a1ceb2dff58a8508e50",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-22"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — Codes Bizarre Run",
-    "description": "The rules for using Codes Bizarre Run: an independent, unofficial reference for A Bizarre Run codes, with no affiliation to the game's developer.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "e1688dd8cf215cc6a01c4961135fe9351d4145db7f26ef47b76934ec79f9c2fa",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:8e9aeb6bac89dcde44ce610b1379573f132021afe26991f6d2f69dbe8b79df8e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-22"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — Codes Bizarre Run",
-    "description": "What Codes Bizarre Run stores in your browser: no tracking cookies, no account, no ads. Here is what the site does and does not set.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy — Codes Bizarre Run",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "cbf31724b9f30a508496b54ad453e92f22baeed1624353f4866bfa8b441d09b4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:265df9555f225d2b277aeed3ba5b91aa407bf215883aa6a38ba315e37e94d0a9",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-22"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "A Bizarre Run Codes — Working Codes & Last Checked Dates",
+      "description": "Track working A Bizarre Run codes with a last-checked date and a source you can open. Redeem steps, in-game rewards and Stands in one place. Unofficial fan site.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Codes",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "4ab4c3644ddfc5b2c9d78cde745fd3cd25365fafd8b16d64f10d1c603cc4453a",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:a9c9109136ca828dd375653d9224fd15bf49b15f3c3d5587f8fabbfa7e1864cb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Codes Bizarre Run — Report a Wrong Code",
+      "description": "Report an A Bizarre Run code that no longer works, send a missing one, or ask about privacy. Message the site through the form on this page.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2c6e801a49819bad16605e19115e333ac465cf0112670e51ea5b8ea9d67688e5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4a9bd3a0ac84ccdb6d1bd8383a5a3e53b66d89e173950c86ed08bf83652aeb28",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Codes Bizarre Run",
+      "description": "What Codes Bizarre Run keeps and what it never asks for, how reader counts work, and how to reach the owner about your data.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6a9f405c39429f629a73b6172e8b85be0c12003e8f3428861e82b2b40d85f3b3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c98462c3727795bc6235b723e58c18195674793e12a73a1ceb2dff58a8508e50",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — Codes Bizarre Run",
+      "description": "The rules for using Codes Bizarre Run: an independent, unofficial reference for A Bizarre Run codes, with no affiliation to the game's developer.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e1688dd8cf215cc6a01c4961135fe9351d4145db7f26ef47b76934ec79f9c2fa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8e9aeb6bac89dcde44ce610b1379573f132021afe26991f6d2f69dbe8b79df8e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — Codes Bizarre Run",
+      "description": "What Codes Bizarre Run stores in your browser: no tracking cookies, no account, no ads. Here is what the site does and does not set.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy — Codes Bizarre Run",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cbf31724b9f30a508496b54ad453e92f22baeed1624353f4866bfa8b441d09b4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:265df9555f225d2b277aeed3ba5b91aa407bf215883aa6a38ba315e37e94d0a9",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    }
+  ],
   "nav": [
-  {
-    "label": "Codes",
-    "href": "/"
-  }
-],
+    {
+      "label": "Codes",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#152a86",
-  "surface": "#0b1538",
-  "text": "#f4f1e4",
-  "accent": "#ffd028",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "opening",
-    "codes-table",
-    "status-legend",
-    "what-codes-do",
-    "how-to-redeem-quick",
-    "update-watch",
-    "sources",
-    "faq"
-  ],
-  "density": "compact",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.42,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#152a86",
     "surface": "#0b1538",
     "text": "#f4f1e4",
     "accent": "#ffd028",
-    "secondary": "#e23d4e",
-    "gradient": {
-      "angle": 195,
-      "from": "#313e7b",
-      "to": "#5b5c6a"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "opening",
+      "codes-table",
+      "status-legend",
+      "what-codes-do",
+      "how-to-redeem-quick",
+      "update-watch",
+      "sources",
+      "faq"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.42,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#152a86",
+      "surface": "#0b1538",
+      "text": "#f4f1e4",
+      "accent": "#ffd028",
+      "secondary": "#e23d4e",
+      "gradient": {
+        "angle": 195,
+        "from": "#313e7b",
+        "to": "#5b5c6a"
+      },
+      "font": "'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "headingFont": "'Anton', 'Arial Narrow', Impact, sans-serif"
     },
-    "font": "'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
-    "headingFont": "'Anton', 'Arial Narrow', Impact, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": "",
-    "cards": "",
-    "prose": "",
-    "table": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "cards": "",
+      "prose": "",
+      "table": ""
     },
-    "displayFloorBoost": 1.15,
-    "textureOpacity": 0.08,
-    "motion": {
-      "duration": 0.9,
-      "distance": 0.8
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every row says when it was last checked.",
-    "lede": "Every A Bizarre Run code with its status, the date it was last checked and a source you can open."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "一条横幅：左侧品牌标记与站名，旁边成组放 Codes 与 Contact 两个链接，右侧留空（本站没有账户也没有主行动）",
-        "label": "Site header"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.15
       },
-      {
-        "type": "hero",
-        "variant": "页首文案：一行 Anton 大标题压在工具之上；该段落的正文与两个链接作为工具下方的短答案呈现，工具之上不放任何说明、徽",
-        "label": "A Bizarre Run Codes",
-        "emphasis": "lead",
-        "span": 12
-      },
-      {
-        "type": "tool",
-        "variant": "深墨蓝记分牌面板：面板头部是该段标题与一句说明，其下一行搜索框与状态筛选（两列），再下是五列表格——每一行是一条赛道牌位",
-        "source": "codes-table",
-        "label": "A Bizarre Run codes — live status",
-        "emphasis": "lead",
-        "span": 12,
-        "capability": "codes-query",
-        "motion": "首次绘制后各行状态灯依次点亮一次（按行序错开 80ms，透明度与 0.9→1 缩放），只播一次"
-      },
-      {
-        "type": "statusStrip",
-        "variant": "面板底部的三组数字（93,668,433 访问、约 2,490 人在线、240,616 收藏），用小字排在表格下方，不加",
-        "source": "codes-table",
-        "label": "The numbers",
-        "emphasis": "quiet",
-        "span": 12
-      },
-      {
-        "type": "cards",
-        "variant": "三块状态牌：Working 绿、Expired 红、Unconfirmed 中性浅灰，每块带状态灯圆点与改变它的那条规则",
-        "source": "status-legend",
-        "span": 12
-      },
-      {
-        "type": "prose",
-        "variant": "两条短项并排，讲码给什么；标题用 Anton，正文不超过 68 字符行宽",
-        "source": "what-codes-do",
-        "span": 12
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "三步兑换，游戏内按键原词 SHIFT、F、B、C 用等宽字做成键帽",
-                "source": "how-to-redeem-quick"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "4:5 竖裁的图库照片放在步骤右侧，图注在图片下方小字；窄屏时排在步骤之后",
-                "source": "how-to-redeem-quick",
-                "label": "Player holding a phone mid-session"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "两条短项：新码什么时候来；哪一行错了怎么报",
-                "source": "update-watch"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "来源说明与两条小字，链接为下划线文本，不加外框",
-                "source": "sources",
-                "emphasis": "quiet"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "variant": "六个问答成对排列（dt/dd），问题用 Anton 小标题，答案 68 字符行宽；不用卡片包围",
-        "label": "What players ask"
-      },
-      {
-        "type": "actions",
-        "variant": "全页唯一的收尾动作：链接文字复用码表标题「A Bizarre Run codes — live status」，指向 #"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.15,
+      "textureOpacity": 0.08,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "标题一行，副文一行；不放图片",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "该写什么与能处理的范围，作为表单旁的清单，手机上排在表单之后",
-                  "source": "contact"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "发送之后会发生什么，安静层级，分成两栏",
-          "source": "after-you-send",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every row says when it was last checked.",
+      "lede": "Every A Bizarre Run code with its status, the date it was last checked and a source you can open."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "开篇：h1 与一段短说明，落在深墨蓝牌面上",
-          "emphasis": "lead",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "七条条款，小标题与正文贴成一组，组与组之间用组距",
-          "source": "privacy",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "末段短条款，安静层级",
-          "source": "cookie-choices",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "开篇：h1、短说明与两个链接",
-          "emphasis": "lead",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "条款单条，小标题与正文成组",
-          "source": "terms",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "变更与联系，安静层级",
-          "source": "changes",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "开篇：h1、短说明与一个回码表的链接",
-          "emphasis": "lead",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "四条政策，小标题与正文成组",
-          "source": "cookies",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "询问与相关页面链接",
-          "source": "asking",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "variant": "单条问答，用与首页相同的问答样式",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -618,172 +362,441 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "标题一行，副文一行；不放图片",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "该写什么与能处理的范围，作为表单旁的清单，手机上排在表单之后",
+                    "source": "contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "发送之后会发生什么，安静层级，分成两栏",
+            "source": "after-you-send",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "开篇：h1 与一段短说明，落在深墨蓝牌面上",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "七条条款，小标题与正文贴成一组，组与组之间用组距",
+            "source": "privacy",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "末段短条款，安静层级",
+            "source": "cookie-choices",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "开篇：h1、短说明与两个链接",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "条款单条，小标题与正文成组",
+            "source": "terms",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "变更与联系，安静层级",
+            "source": "changes",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "开篇：h1、短说明与一个回码表的链接",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "四条政策，小标题与正文成组",
+            "source": "cookies",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "询问与相关页面链接",
+            "source": "asking",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "单条问答，用与首页相同的问答样式",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "一条横幅：左侧品牌标记与站名，旁边成组放 Codes 与 Contact 两个链接，右侧留空（本站没有账户也没有主行动）",
+            "label": "Site header"
+          },
+          {
+            "type": "hero",
+            "variant": "页首文案：一行 Anton 大标题压在工具之上；该段落的正文与两个链接作为工具下方的短答案呈现，工具之上不放任何说明、徽",
+            "label": "A Bizarre Run Codes",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "tool",
+            "variant": "深墨蓝记分牌面板：面板头部是该段标题与一句说明，其下一行搜索框与状态筛选（两列），再下是五列表格——每一行是一条赛道牌位",
+            "source": "codes-table",
+            "label": "A Bizarre Run codes — live status",
+            "emphasis": "lead",
+            "span": 12,
+            "capability": "codes-query",
+            "motion": "首次绘制后各行状态灯依次点亮一次（按行序错开 80ms，透明度与 0.9→1 缩放），只播一次"
+          },
+          {
+            "type": "statusStrip",
+            "variant": "面板底部的三组数字（93,668,433 访问、约 2,490 人在线、240,616 收藏），用小字排在表格下方，不加",
+            "source": "codes-table",
+            "label": "The numbers",
+            "emphasis": "quiet",
+            "span": 12
+          },
+          {
+            "type": "cards",
+            "variant": "三块状态牌：Working 绿、Expired 红、Unconfirmed 中性浅灰，每块带状态灯圆点与改变它的那条规则",
+            "source": "status-legend",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "variant": "两条短项并排，讲码给什么；标题用 Anton，正文不超过 68 字符行宽",
+            "source": "what-codes-do",
+            "span": 12
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "三步兑换，游戏内按键原词 SHIFT、F、B、C 用等宽字做成键帽",
+                    "source": "how-to-redeem-quick"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "4:5 竖裁的图库照片放在步骤右侧，图注在图片下方小字；窄屏时排在步骤之后",
+                    "source": "how-to-redeem-quick",
+                    "label": "Player holding a phone mid-session"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "两条短项：新码什么时候来；哪一行错了怎么报",
+                    "source": "update-watch"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "来源说明与两条小字，链接为下划线文本，不加外框",
+                    "source": "sources",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "六个问答成对排列（dt/dd），问题用 Anton 小标题，答案 68 字符行宽；不用卡片包围",
+            "label": "What players ask"
+          },
+          {
+            "type": "actions",
+            "variant": "全页唯一的收尾动作：链接文字复用码表标题「A Bizarre Run codes — live status」，指向 #"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "codes-query",
-    "title": "A Bizarre Run code list — search and status filter",
-    "summary": "Search the published code rows and filter them by status, in the browser; every row keeps its status, last-checked date and source link.",
-    "operation": "dataset-query",
-    "params": {
-      "source": "codes-table",
-      "pageSize": 25,
-      "searchColumns": [
-        "0",
-        "1"
+    {
+      "id": "codes-query",
+      "title": "A Bizarre Run code list — search and status filter",
+      "summary": "Search the published code rows and filter them by status, in the browser; every row keeps its status, last-checked date and source link.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "codes-table",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ],
+        "statusFilter": true
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "筛选在本页浏览器内完成，输入内容不离开这台设备。",
+      "inputs": [
+        {
+          "id": "query",
+          "kind": "text",
+          "label": "Search codes",
+          "placeholder": "Code text or status"
+        }
       ],
-      "statusFilter": true
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "筛选在本页浏览器内完成，输入内容不离开这台设备。",
-    "inputs": [
-      {
-        "id": "query",
-        "kind": "text",
-        "label": "Search codes",
-        "placeholder": "Code text or status"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "Codes with status, what they give, last-checked date and source"
-      }
-    ],
-    "states": {
-      "idle": "搜索框为空、状态为 All statuses，表格显示全部行",
-      "working": "输入或切换筛选时即时重算，不离开页面",
-      "success": "表格只剩匹配的行；仅剩一行时仍显示状态灯与核对日期",
-      "error": "无法读取表格数据时显示一句可读的提示并保留筛选控件",
-      "empty": "无匹配时在同一面板内显示空态行：No codes match that search or status."
-    },
-    "validation": [
-      {
-        "id": "query-length",
-        "rule": "搜索词超过 64 字符",
-        "message": "Search is limited to 64 characters."
-      }
-    ],
-    "limits": {
-      "notes": "只在访客浏览器里对页面已印出的行做筛选；不问账号、不代玩家兑换、不向任何服务器发送搜索词。当前唯一一行是 Unconfirmed，因此筛选不会凭空生成码。"
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete",
-      "filter-use"
-    ]
-  }
-],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Codes with status, what they give, last-checked date and source"
+        }
+      ],
+      "states": {
+        "idle": "搜索框为空、状态为 All statuses，表格显示全部行",
+        "working": "输入或切换筛选时即时重算，不离开页面",
+        "success": "表格只剩匹配的行；仅剩一行时仍显示状态灯与核对日期",
+        "error": "无法读取表格数据时显示一句可读的提示并保留筛选控件",
+        "empty": "无匹配时在同一面板内显示空态行：No codes match that search or status."
+      },
+      "validation": [
+        {
+          "id": "query-length",
+          "rule": "搜索词超过 64 字符",
+          "message": "Search is limited to 64 characters."
+        }
+      ],
+      "limits": {
+        "notes": "只在访客浏览器里对页面已印出的行做筛选；不问账号、不代玩家兑换、不向任何服务器发送搜索词。当前唯一一行是 Unconfirmed，因此筛选不会凭空生成码。"
+      },
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "filter-use"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["dataset-query"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "6f378d0335c156b6dd27794445637c6e4ba4f6f5bd38712b0910dbe3de26de9d",
   "assetPlan": [
-  {
-    "path": "/images/redeem-phone-hand.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/228963/pexels-photo-228963.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-playing-candy-crush-on-nokia-smartphone-228963/",
-    "license": "pexels-license",
-    "attribution": "Beata Dudová via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-to-redeem-quick",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "",
-    "shape": ""
-  },
-  {
-    "path": "/images/home-hero.png",
-    "subject": "hero figure depicting the product's core outcome",
-    "purpose": "",
-    "alt": "illustration of the product's core outcome",
-    "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
-    "license": "pexels-license",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/code-list-awaiting-first-verified-code.svg",
-    "subject": "No code text confirmed yet",
-    "purpose": "",
-    "alt": "No code text confirmed yet",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "code-list-awaiting-first-verified-code",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/redeem-phone-hand.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/228963/pexels-photo-228963.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-playing-candy-crush-on-nokia-smartphone-228963/",
+      "license": "pexels-license",
+      "attribution": "Beata Dudová via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-to-redeem-quick",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": ""
+    },
+    {
+      "path": "/images/home-hero.png",
+      "subject": "hero figure depicting the product's core outcome",
+      "purpose": "",
+      "alt": "illustration of the product's core outcome",
+      "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+      "license": "pexels-license",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/code-list-awaiting-first-verified-code.svg",
+      "subject": "No code text confirmed yet",
+      "purpose": "",
+      "alt": "No code text confirmed yet",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "code-list-awaiting-first-verified-code",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#152A86;--surface:#0B1538;--surface-2:#101F58;--text:#F4F1E4;--text-quiet:#C9D0EE;--text-meta:#A7B1DA;--accent:#FFD028;--accent-hi:#FFE06A;--accent-lo:#E5B91F;--on-accent:#0B1538;--secondary:#E23D4E;--line:rgba(244,241,228,.22);--status-working:#35D07F;--status-expired:#FF6A5E;--status-unconfirmed:#AEB8DC;--radius:10px;--radius-sm:6px;--font-display:'Anton','Arial Narrow',Impact,sans-serif;--font-text:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--ease:cubic-bezier(.2,0,.15,1)}\nhtml,body{background:var(--background);color:var(--text)}\nbody{font-family:var(--font-text);-webkit-font-smoothing:antialiased}\nh1,h2,h3{font-family:var(--font-display);font-weight:400;text-transform:none;letter-spacing:0;line-height:1.04;color:var(--text)}\np,li,dd{text-wrap:pretty}\nh1,h2,h3{text-wrap:balance}\na{color:var(--accent);text-underline-offset:3px}\na:hover{color:var(--accent-hi)}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n::selection{background:var(--accent);color:var(--on-accent)}\n.ss-header{background:var(--surface);color:var(--text)}\n.ss-header a{color:var(--text);text-decoration:none}\n.ss-header a:hover{color:var(--accent);text-decoration:underline}\n.ss-hero{background:var(--background)}\n.ss-hero-head h1{color:var(--text)}\n.ss-hero-intro{color:var(--text)}\n.ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius)}\n.ss-tool label,.ss-field-label{color:var(--text-quiet);font-family:var(--font-text);font-weight:700}\ninput[type=text],input[type=email],input[type=search],select,textarea,.ss-field-control{background:var(--surface-2);color:var(--text);border:2px solid var(--line);border-radius:var(--radius-sm);min-height:44px;font-family:var(--font-text);appearance:none}\ninput:hover,select:hover,textarea:hover{border-color:var(--text-quiet)}\ninput:focus-visible,select:focus-visible,textarea:focus-visible{border-color:var(--accent);outline:3px solid var(--accent);outline-offset:2px}\n::placeholder{color:var(--text-meta)}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-sm);font-family:var(--font-text);font-weight:700;min-height:44px;transition:background-color .16s var(--ease),transform .16s var(--ease)}\n.ss-primary:hover{background:var(--accent-hi)}\n.ss-primary:active{background:var(--accent-lo);transform:translateY(1px)}\n.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}\n.ss-primary[aria-disabled=true],.ss-primary:disabled{background:var(--accent);color:var(--on-accent);opacity:.45;cursor:not-allowed;transform:none}\n.ss-secondary{background:transparent;color:var(--text);border:2px solid var(--line);border-radius:var(--radius-sm);min-height:44px;font-family:var(--font-text);font-weight:700}\n.ss-secondary:hover{border-color:var(--accent);color:var(--accent)}\n.ss-secondary:active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}\n.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.copy-btn{font-family:var(--font-mono);background:var(--surface-2);color:var(--text);border:2px solid var(--line);border-radius:var(--radius-sm);min-height:44px;min-width:44px;transition:background-color .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease)}\n.copy-btn:hover{border-color:var(--accent);color:var(--accent)}\n.copy-btn:active{background:var(--accent);color:var(--on-accent)}\n.copy-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.copy-btn[data-copied=true]{background:var(--status-working);color:#06210F;border-color:transparent}\ntable.ss-table,table{width:100%;border-collapse:collapse;background:var(--surface);color:var(--text)}\nthead th{background:var(--surface-2);color:var(--text-quiet);font-family:var(--font-text);font-weight:700;text-align:left}\ntbody tr{background:var(--surface);transition:background-color .16s var(--ease)}\ntbody tr:hover{background:var(--surface-2)}\ntbody td{border-top:2px solid rgba(244,241,228,.12);vertical-align:middle}\ntd.num,.num{font-variant-numeric:tabular-nums;text-align:right}\ncode,kbd,.code-string{font-family:var(--font-mono)}\nkbd{background:var(--surface-2);border:2px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--text)}\n.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:999px;background:var(--surface-2);color:var(--text)}\n.status::before{content:\"\";width:10px;height:10px;border-radius:50%;background:var(--status-unconfirmed);flex:none}\n.status[data-status=working]::before{background:var(--status-working)}\n.status[data-status=expired]::before{background:var(--status-expired)}\n.status[data-status=unconfirmed]::before{background:var(--status-unconfirmed)}\n.stamp{font-family:var(--font-text);font-size:13px;color:var(--text-meta);font-variant-numeric:tabular-nums}\n.ss-band{background:var(--surface);color:var(--text)}\n.ss-footer{background:var(--surface);color:var(--text-quiet)}\n.ss-footer a{color:var(--text-quiet)}\n.ss-footer a:hover{color:var(--accent)}\n@media (prefers-reduced-motion: no-preference){tbody tr{animation:lane-in .28s var(--ease) both}tbody tr:nth-child(2){animation-delay:.08s}tbody tr:nth-child(3){animation-delay:.16s}tbody tr:nth-child(4){animation-delay:.24s}@keyframes lane-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "codes-query"
+    "executableCapabilityIds": [
+      "codes-query"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Anton&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Anton&display=swap"],
   "ogImage": "/images/home-hero.png",
   "brandLogo": null,
   "footerGroups": [
-  {
-    "title": "Codes",
-    "links": [
-      {
-        "label": "A Bizarre Run codes",
-        "href": "/"
-      },
-      {
-        "label": "Report a wrong code",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Codes",
+      "links": [
+        {
+          "label": "A Bizarre Run codes",
+          "href": "/"
+        },
+        {
+          "label": "Report a wrong code",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Codes Bizarre Run is an independent fan site, not affiliated with Roblox, A Bizarre Run or its creators. Each row's date is when it was last checked against a public source."
 }
