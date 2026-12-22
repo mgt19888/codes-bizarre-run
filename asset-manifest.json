@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/home-hero.png",
+    "/images/redeem-phone-hand.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/code-list-awaiting-first-verified-code.svg"
+  ],
+  "missing": [
+    "/brand/logo.svg"
+  ]
+}

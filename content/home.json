@@ -1,0 +1,186 @@
+{
+  "title": "A Bizarre Run Codes — Working Codes & Last Checked Dates",
+  "description": "Track working A Bizarre Run codes with a last-checked date and a source you can open. Redeem steps, in-game rewards and Stands in one place. Unofficial fan site.",
+  "h1": "A Bizarre Run Codes",
+  "heroText": "A Bizarre Run (UPD 6) puts new codes out as its like count climbs, and the row below is the honest state of this list: no code text has been confirmed against the live game yet, so every row reads Unconfirmed rather than borrowed from another JoJo game. Each row shows its status and the date it was last checked, so you can see what is solid before you type anything. Check the status legend for what each label means.",
+  "ctas": [
+    {
+      "label": "See the status legend",
+      "href": "/#status-legend",
+      "primary": true
+    },
+    {
+      "label": "Report a wrong code",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "codes-table",
+      "title": "A Bizarre Run codes — live status",
+      "body": "This is the whole list right now. A row stays Unconfirmed until its text is seen working in the live game, and no row has got there yet.",
+      "items": [
+        {
+          "title": "The numbers",
+          "body": "The same listing showed 93,668,433 visits and about 2,490 people playing when it was read on 2026-12-22, and 240,616 players have favourited it."
+        }
+      ],
+      "table": {
+        "caption": "A Bizarre Run codes, status and last-checked date",
+        "columns": [
+          "Code",
+          "Status",
+          "What it gives",
+          "Last checked",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "No code text confirmed yet",
+              "Unconfirmed",
+              "Not confirmed",
+              "Read the update batch",
+              "https://games.roblox.com/v1/games?universeIds=9867225552"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "code-list-awaiting-first-verified-code",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-22",
+            "sourceUrl": "https://games.roblox.com/v1/games?universeIds=9867225552"
+          }
+        ],
+        "lastCheckedAt": "2026-12-22"
+      }
+    },
+    {
+      "id": "status-legend",
+      "title": "What each status means",
+      "body": "Every code on this page carries one of three labels, and a label only changes after the code has been opened in the live game. The label, the date and the source link are the whole claim.",
+      "items": [
+        {
+          "title": "Working",
+          "body": "Seen accepted by the game on the last-checked date. Anything not re-checked within 7 days drops to Unconfirmed rather than staying labelled Working on trust."
+        },
+        {
+          "title": "Expired",
+          "body": "The game rejected the code. The row keeps the reason it was checked so you can tell a missed code from a closed event."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "No source shows it working. Equal to missing, not equal to a hint, so treat it as unavailable."
+        }
+      ]
+    },
+    {
+      "id": "what-codes-do",
+      "title": "What codes hand out",
+      "body": "The official description spells out one future code: \"500K LIKES FOR A NEW CODE!\". So a code released at that like mark could hand out in-game rewards, though the game names no reward in advance and this page will not guess one.",
+      "items": [
+        {
+          "title": "What a code can give",
+          "body": "Nothing is confirmed until it is opened. If the live game shows a reward, this page names it beside the code; until then a code says what it gives only when a source says it."
+        },
+        {
+          "title": "Other gifts in the game",
+          "body": "The official group is the other place the game announces, and its public listing showed 628,341 members in late 2026. Joining is free and stays with the game, not with this page."
+        }
+      ]
+    },
+    {
+      "id": "how-to-redeem-quick",
+      "title": "Redeeming in a hurry",
+      "body": "Redeem codes go in through the game's own menu, with the button names the official listing uses. Here is the path so nobody has to guess on a phone.",
+      "steps": [
+        {
+          "title": "1. Open the game menu",
+          "body": "Start A Bizarre Run and open the in-game menu button, then tap Redemption in the menu. Codes are entered there and nowhere else."
+        },
+        {
+          "title": "2. Paste the code",
+          "body": "Paste the code text, mind the capitals, and confirm. The game answers Accepted or refuses it."
+        },
+        {
+          "title": "3. Check what you got",
+          "body": "Read the reward the game shows. The official listing's controls header gives the same jump, sprint and Stand calls the game uses, so a failed paste is the only thing left to explain."
+        }
+      ]
+    },
+    {
+      "id": "update-watch",
+      "title": "Update watch",
+      "body": "This listing was updated 2026-12-21, and the game's own description says new content is added weekly while it is in beta. Updates are the routine here, so the list is re-checked every 7 days, and the last-checked date on each row is the stamp you can trust.",
+      "items": [
+        {
+          "title": "When new codes land",
+          "body": "A stated code arrives on a like milestone, so the most likely window is right after a fresh update or a counter tick. The listing is the fastest place to see either."
+        },
+        {
+          "title": "If a row is wrong",
+          "body": "Send the code text and what the game said, and the row gets re-checked from the [contact page](/contact/). Corrections are the one reliable way this list stays honest."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where these facts come from",
+      "body": "Every game fact here is traceable to a public Roblox endpoint, read on the date shown. This site is independent: it is not affiliated with Roblox, the game or its creators. The [games.roblox.com listing](https://games.roblox.com/v1/games?universeIds=9867225552), the [Roblox omni-search record](https://apis.roblox.com/search-api/omni-search?searchQuery=bizarre%20run&sessionId=seed1&pageType=all), the [group profile](https://groups.roblox.com/v1/groups/103629467) and the [icon endpoint](https://thumbnails.roblox.com/v1/games/icons?universeIds=9867225552&returnPolicy=PlaceHolder&size=512x512&format=Png&isCircular=false) were all read on 2026-12-22. The listing carried the update name, the like-milestone code line, the weekly beta note and the controls list.",
+      "items": [
+        {
+          "title": "Still checking Stands",
+          "body": "A Stands reference is being prepared from the same public sources; when it holds per-Stand figures this page will point to it."
+        },
+        {
+          "title": "Last check of this page",
+          "body": "2026-12-22, the date the listing, the group record and the icon were last read."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I know a code is still good?",
+      "answer": "Its status label and last-checked date tell you. A row marked Working was opened in the game on that date and has been re-checked within 7 days; anything older, or marked Expired, is shown as it stands rather than assumed live."
+    },
+    {
+      "question": "Are these codes for other JoJo games?",
+      "answer": "No. This page covers only A Bizarre Run's own codes. Other Roblox games in the JoJo fan set run their own code lists, and a code from one of those will not redeem in this game."
+    },
+    {
+      "question": "How many codes does this page list?",
+      "answer": "One row today, and it is marked Unconfirmed. The game has stated a like counter will trigger a new code, but no code text has been confirmed in the live game yet, so the page does not claim more than it can show."
+    },
+    {
+      "question": "Do I need a Roblox account or a login here?",
+      "answer": "No account is needed to read the page, and this site never asks for Roblox credentials. You redeem inside your own copy of the game with the code; this page only lists code text and the path to the in-game menu."
+    },
+    {
+      "question": "Why does the list look so short right now?",
+      "answer": "Because a code is only listed once its text is seen working in the live game. Rather than pad the table with old or borrowed codes, the page keeps one honest Unconfirmed row and names the only stated source of a new code: the like counter on the game's listing."
+    },
+    {
+      "question": "What is Unconfirmed, and why is the row shown?",
+      "answer": "Unconfirmed means no source shows the code working in the live game. The row is kept so you can see the deadline was met: the game listing was checked on the date shown and still names no code text."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "A Bizarre Run Codes — Working Codes & Last Checked Dates",
+    "description": "Track working A Bizarre Run codes with a last-checked date and a source you can open. Redeem steps, in-game rewards and Stands in one place. Unofficial fan site.",
+    "inLanguage": "en",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "author": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

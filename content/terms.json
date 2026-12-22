@@ -1,0 +1,56 @@
+{
+  "title": "Terms of Use — Codes Bizarre Run",
+  "description": "The rules for using Codes Bizarre Run: an independent, unofficial reference for A Bizarre Run codes, with no affiliation to the game's developer.",
+  "h1": "Terms of Use",
+  "heroText": "Codes Bizarre Run is an independent, unofficial fan reference for the Roblox game A Bizarre Run. These terms cover what this site is, what a code list entry means, and how to use the site fairly.",
+  "ctas": [
+    {
+      "label": "See the working code list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "terms",
+      "title": "Terms of use",
+      "body": "By using Codes Bizarre Run you agree to these terms. They describe the site as it is and the limits of what its code list can tell you.",
+      "items": [
+        {
+          "title": "Fair use",
+          "body": "You may read the [main code page](/), link to the site, and quote it with attribution. You may not copy the whole code database into another site or resell its content as your own."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes and contact",
+      "body": "These terms may be updated as the site changes. A question about them, or a wrong code in the list, can be sent through the form on the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use — Codes Bizarre Run",
+    "url": "https://site.example/terms/",
+    "author": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "dateModified": "2026-12-22",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Codes Bizarre Run",
+      "url": "https://site.example/"
+    }
+  }
+}

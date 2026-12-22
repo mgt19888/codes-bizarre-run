@@ -1,0 +1,47 @@
+{
+  "title": "Contact Codes Bizarre Run — Report a Wrong Code",
+  "description": "Report an A Bizarre Run code that no longer works, send a missing one, or ask about privacy. Message the site through the form on this page.",
+  "h1": "Contact Codes Bizarre Run",
+  "heroText": "Codes Bizarre Run is run by its owner, and a message from a player is the fastest way a wrong row gets fixed. Use the form on this page to report a code that no longer works, send one that is missing, or ask about privacy. Corrections are read before the status and date on a row change.",
+  "ctas": [
+    {
+      "label": "Report a wrong code",
+      "href": "/#codes-table",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "contact",
+      "title": "What to write in",
+      "body": "Pick the line that matches your message and send the details below; with them a report can be acted on without a back-and-forth. No account is needed to send it.",
+      "items": [
+        {
+          "title": "A code that no longer works",
+          "body": "Send the code text, the date the game rejected it, and the message the game showed."
+        },
+        {
+          "title": "A code that is missing",
+          "body": "Send the code text and where you saw it, with a screenshot of the redemption result if you have one."
+        },
+        {
+          "title": "A fact that looks wrong",
+          "body": "Name the section and say what you saw instead; the source behind that line is re-read."
+        },
+        {
+          "title": "Privacy or a data request",
+          "body": "Say what you want removed or explained. The [privacy policy](/privacy/) lists what this site does and does not keep."
+        },
+        {
+          "title": "What this site cannot help with",
+          "body": "It cannot reset a Roblox account, change a game balance, or issue a code of its own. Those belong to Roblox and the game's creators."
+        }
+      ]
+    },
+    {
+      "id": "after-you-send",
+      "title": "After you send",
+      "body": "The site's message form delivers your note to its owner. The [terms of use](/terms/) set out the rest of the arrangement between you and this page."
+    }
+  ]
+}

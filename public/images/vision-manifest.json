@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T17:09:44.102Z",
+  "assets": {
+    "/images/home-hero.png": {
+      "path": "/images/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Abstract green 3D scene with a geometric sculpture centered on a pedestal; a monochrome room with layered wall panels, blocks, and small vent-like details.",
+      "subjectTags": [
+        "3d-render",
+        "abstract-sculpture",
+        "green",
+        "geometric",
+        "pedestal",
+        "minimal"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T17:09:44.102Z",
+      "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
+    },
+    "/images/redeem-phone-hand.jpg": {
+      "path": "/images/redeem-phone-hand.jpg",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up of two hands holding a black HTC smartphone at an angle; the screen shows a colorful puzzle game with a grid of candy-like pieces and a small score. Background is dark and blurred.",
+      "subjectTags": [
+        "hands",
+        "smartphone",
+        "mobile-game",
+        "puzzle-game",
+        "gameplay",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T17:09:44.102Z",
+      "sourceEtag": "5ab437eb63958d5118e0a3f5fe143d34"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-22T17:09:44.102Z"
+  }
+}

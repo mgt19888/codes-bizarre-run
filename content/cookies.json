@@ -1,0 +1,69 @@
+{
+  "title": "Cookie Policy — Codes Bizarre Run",
+  "description": "What Codes Bizarre Run stores in your browser: no tracking cookies, no account, no ads. Here is what the site does and does not set.",
+  "h1": "Cookie Policy",
+  "heroText": "Codes Bizarre Run keeps no account and does not track you. This page explains what little the site stores in your browser and what it does not.",
+  "ctas": [
+    {
+      "label": "Back to the code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies",
+      "title": "Cookie policy",
+      "body": "This page is a plain-English cookie policy for Codes Bizarre Run. It covers the site itself and does not speak for Roblox or the game.",
+      "items": [
+        {
+          "title": "No tracking cookies",
+          "body": "Codes Bizarre Run does not set advertising or analytics cookies and does not run ad networks. There is no account to keep you signed in, so no login cookie exists."
+        },
+        {
+          "title": "Local preferences",
+          "body": "A small preference may be saved in your browser, such as a last-viewed filter or a dismissed notice. It stays on your device and is not uploaded to the site."
+        },
+        {
+          "title": "Third-party services",
+          "body": "If a hosting or font service is used to serve the page, that provider may log basic technical data under its own policy. It is not combined with a player profile."
+        },
+        {
+          "title": "Your control",
+          "body": "Clearing your browser's site data removes anything the site saved. Because no cookie is required to read the [code list](/), the page works the same without it."
+        }
+      ]
+    },
+    {
+      "id": "asking",
+      "title": "Asking about cookies",
+      "body": "Anything this page does not cover can be sent through the form on the [contact page](/contact/). The [privacy policy](/privacy/) lists what the site collects, and the [terms of use](/terms/) set out how the site may be used."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who can I ask about data and privacy?",
+      "answer": "Send a question through the form on the contact page and it goes to the site's owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy — Codes Bizarre Run",
+    "url": "https://site.example/cookies/",
+    "author": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "dateModified": "2026-12-22",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Codes Bizarre Run",
+      "url": "https://site.example/"
+    }
+  }
+}

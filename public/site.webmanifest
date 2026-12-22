@@ -1,0 +1,10 @@
+{
+  "name": "Codes Bizarre Run",
+  "short_name": "Codes Bizarre Run",
+  "description": "Copy working A Bizarre Run codes, each with its status, last-checked date and a source link you can open. Redeem steps and Stand list. Unofficial fan site.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#152a86",
+  "theme_color": "#152a86",
+  "icons": []
+}
