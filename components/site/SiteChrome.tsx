@@ -1,3 +1,6 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteEvents } from "@/components/SiteEvents";
@@ -22,11 +25,11 @@ function normalizePath(value?: string): string {
 }
 
 export function SiteHeader({ config, currentPath }: SiteChromeProps) {
+  const pathname = usePathname();
   const language = config?.language || "en";
   const t = uiStringsFor(language);
-  const current = normalizePath(currentPath);
+  const current = normalizePath(pathname || currentPath);
   const nav = Array.isArray(config?.nav) ? config.nav : [];
-  const brandLogo = config?.brandLogo || null;
   const brandName = config?.brandName || t.brandName;
 
   const navItems: FooterLink[] = [
@@ -47,9 +50,9 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
       </a>
       <div className="site-header-inner">
         <a className="brand" href="/" aria-label={t.homeLabel}>
-          {brandLogo ? (
+          {config.brandLogo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img className="brand-logo" src={brandLogo} alt="" width={38} height={38} />
+            <img className="brand-logo" src={config.brandLogo} alt="" width={38} height={38} />
           ) : (
             <span className="brand-mark" aria-hidden="true">
               {t.brandMark}
@@ -77,13 +80,14 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
 }
 
 export function SiteFooter({ config, currentPath }: SiteChromeProps) {
+  const pathname = usePathname();
   const language = config?.language || "en";
   const t = uiStringsFor(language);
   const groups = (Array.isArray(config?.footerGroups) ? config.footerGroups : []) as FooterGroup[];
   const note = config?.footerNote || t.footerNote;
 
   return (
-    <footer className="site-footer" data-path={normalizePath(currentPath)}>
+    <footer className="site-footer" data-path={normalizePath(pathname || currentPath)}>
       <div className="wrap">
         <div className="footer-grid">
           {groups.map((group, index) => {
