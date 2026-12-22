@@ -15,23 +15,35 @@ export function CookiesPage({ content, config }: Props) {
       <SiteHeader config={config} currentPath="/cookies/" />
       <main id="main" className="page-main">
         <div className="wrap">
-          <div className="legal-head narrow">
+          <div className="legal-head">
             <h1>{content.h1}</h1>
             {content.heroText ? <RichText text={content.heroText} className="lead" /> : null}
           </div>
-          <article className="legal-article narrow cookies-article">
-            {sections.map((section) => (
-              <section id={section.id} key={section.id}>
-                <h2>{section.title}</h2>
-                <SectionBody section={section} />
-              </section>
-            ))}
-            <div className="closing">
-              <a className="ss-primary" href="/">
-                {t.backToCodes}
-              </a>
-            </div>
-          </article>
+          <div className="legal-layout">
+            <aside className="toc" aria-label={t.tocLabel}>
+              <h2>{t.tocLabel}</h2>
+              <ul>
+                {sections.map((section) => (
+                  <li key={section.id}>
+                    <a href={`#${section.id}`}>{section.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+            <article className="legal-article cookies-article">
+              {sections.map((section) => (
+                <section id={section.id} key={section.id}>
+                  <h2>{section.title}</h2>
+                  <SectionBody section={section} />
+                </section>
+              ))}
+              <div className="closing">
+                <a className="ss-primary" href="/">
+                  {t.backToCodes}
+                </a>
+              </div>
+            </article>
+          </div>
         </div>
       </main>
       <SiteFooter config={config} currentPath="/cookies/" />

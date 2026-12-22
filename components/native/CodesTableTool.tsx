@@ -106,7 +106,7 @@ export function CodesTableTool({
 
       <div className="result-area" data-tool-output aria-live="polite">
         <p className="result-meta">
-          {shown} / {total} · {countText}
+          {active ? formatMessage(t.codesLoaded, { shown, total }) : countText}
         </p>
         {shown > 0 ? (
           <div className="table-scroll">

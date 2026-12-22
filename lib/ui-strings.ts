@@ -50,7 +50,7 @@ const primary = {
   rowCountOne: "1 code",
   rowCountMany: "{count} codes",
   checkedPrefix: "Last checked",
-  codesLoaded: "{shown} of {total} codes shown",
+  codesLoaded: "{shown} of {total} shown",
   sourceLink: "Source",
   copyCode: "Copy code",
   copied: "Copied",
