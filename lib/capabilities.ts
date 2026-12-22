@@ -4,63 +4,66 @@ import { run as datasetQuery } from "./capability-ops/dataset-query";
 
 export const capabilityContracts: CapabilityContract[] = [
   {
-    "id": "codes-query",
-    "title": "A Bizarre Run code list — search and status filter",
-    "summary": "Search the published code rows and filter them by status, in the browser; every row keeps its status, last-checked date and source link.",
+    "id": "codes-table",
+    "title": "A Bizarre Run code status table",
+    "summary": "搜索并按状态筛选已发布的五行码表；每一行保留状态灯、最后核对日期与可打开的来源链接。",
     "operation": "dataset-query",
     "params": {
-      "source": "codes-table",
+      "source": "about",
       "pageSize": 25,
       "searchColumns": [
         "0",
-        "1"
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "statusFilter": true
     },
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "筛选在本页浏览器内完成，输入内容不离开这台设备。",
+    "privacyNote": "搜索词与筛选状态只在浏览器内使用，不上传、不存储。",
     "inputs": [
       {
         "id": "query",
         "kind": "text",
-        "label": "Search codes",
-        "placeholder": "Code text or status"
+        "label": "Search the code list"
       }
     ],
     "outputs": [
       {
         "kind": "table",
-        "label": "Codes with status, what they give, last-checked date and source"
+        "label": "Code rows: Code, Status, What it gives, Last checked, Source"
       }
     ],
     "states": {
-      "idle": "搜索框为空、状态为 All statuses，表格显示全部行",
-      "working": "输入或切换筛选时即时重算，不离开页面",
-      "success": "表格只剩匹配的行；仅剩一行时仍显示状态灯与核对日期",
-      "error": "无法读取表格数据时显示一句可读的提示并保留筛选控件",
-      "empty": "无匹配时在同一面板内显示空态行：No codes match that search or status."
+      "idle": "五列码表显示已发布的唯一一行：状态 Unconfirmed 灯亮信号黄，最后核对 2026-12-22，来源为可打开的 Roblox 游戏列表链接。",
+      "working": "筛选在本地即时进行，不显示旋转器；行在 180ms 内淡入落位。",
+      "success": "匹配的行显示；确认行数仍按数据如实为 0。",
+      "error": "查询异常时保留已发布的行，并在面板内给一句人话说明。",
+      "empty": "无匹配时在面板内显示 “No row matches this filter.”，筛选控件保持可见可改。"
     },
     "validation": [
       {
         "id": "query-length",
-        "rule": "搜索词超过 64 字符",
-        "message": "Search is limited to 64 characters."
+        "rule": "query 去空格并截断到 60 个字符",
+        "message": "Search text is capped at 60 characters."
       }
     ],
     "limits": {
-      "notes": "只在访客浏览器里对页面已印出的行做筛选；不问账号、不代玩家兑换、不向任何服务器发送搜索词。当前唯一一行是 Unconfirmed，因此筛选不会凭空生成码。"
+      "maxInputBytes": 1024,
+      "notes": "数据集只有一行，查询在访客浏览器内完成，无网络请求。"
     },
     "telemetry": [
       "task-start",
-      "task-complete",
-      "filter-use"
+      "source-open",
+      "task-complete"
     ]
   }
 ];
 
 export const capabilityRunners: Record<string, CapabilityRunner> = {
-  "codes-query": datasetQuery,
+  "codes-table": datasetQuery,
 };
 
 export function capabilityById(id?: string): CapabilityContract | undefined {

@@ -1,67 +1,128 @@
 {
-  "title": "Cookie Policy — Codes Bizarre Run",
-  "description": "What Codes Bizarre Run stores in your browser: no tracking cookies, no account, no ads. Here is what the site does and does not set.",
-  "h1": "Cookie Policy",
-  "heroText": "Codes Bizarre Run keeps no account and does not track you. This page explains what little the site stores in your browser and what it does not.",
+  "title": "Cookies Notice — Codes Bizarre Run",
+  "description": "Codes Bizarre Run sets no advertising and no analytics cookies: here is what the browser keeps on this fan reference, and how to clear it.",
+  "h1": "Cookies Notice — Codes Bizarre Run",
+  "heroText": "Codes Bizarre Run sets no advertising cookies and no analytics cookies, and it does not sign anyone in. One small preference record lets the browser remember how you like the pages to look; it holds nothing about your account, because the site has none.",
   "ctas": [
     {
-      "label": "Back to the code list",
-      "href": "/",
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "cookies",
-      "title": "About this policy",
-      "body": "This page is a plain-English cookie policy for Codes Bizarre Run. It covers the site itself and does not speak for Roblox or the game.",
+      "id": "this-notice",
+      "title": "What this notice covers",
+      "body": "This notice covers the pages of Codes Bizarre Run and the one browser record they rely on. It is written to be read in a minute.",
       "items": [
         {
-          "title": "No tracking cookies",
-          "body": "Codes Bizarre Run does not set advertising or analytics cookies and does not run ad networks. There is no account to keep you signed in, so no login cookie exists."
+          "title": "Pages it covers",
+          "body": "Every page here, from the code list to the legal notices, including the [terms of use](/terms/)."
         },
         {
-          "title": "Local preferences",
-          "body": "A small preference may be saved in your browser, such as a last-viewed filter or a dismissed notice. It stays on your device and is not uploaded to the site."
-        },
-        {
-          "title": "Third-party services",
-          "body": "If a hosting or font service is used to serve the page, that provider may log basic technical data under its own policy. It is not combined with a player profile."
-        },
-        {
-          "title": "Your control",
-          "body": "Clearing your browser's site data removes anything the site saved. Because no cookie is required to read the [code list](/), the page works the same without it."
+          "title": "Where the list comes from",
+          "body": "The rows are read from the publisher's own public listing rather than typed in by hand, and a row stays Unconfirmed until it is seen working in the game."
         }
       ]
     },
     {
-      "id": "asking",
-      "title": "Asking about cookies",
-      "body": "Anything this page does not cover can be sent through the form on the [contact page](/contact/). The [privacy policy](/privacy/) lists what the site collects, and the [terms of service](/terms/) set out how the site may be used."
+      "id": "what-is-not-set",
+      "title": "What is not set",
+      "body": "No cookie here tracks you across sites, feeds ads or counts your visit for a third party. The pages load the code list straight from this site, so no external script has to run first for you to read a row.",
+      "items": [
+        {
+          "title": "No analytics cookie",
+          "body": "The site does not measure which pages you open with a tracking pixel, an analytics cookie or a session recorder."
+        },
+        {
+          "title": "No advertising cookie",
+          "body": "Nothing on these pages is sold, so no advertiser cookie or pixel is embedded in a page."
+        },
+        {
+          "title": "No sign-in cookie",
+          "body": "There is no account to keep, so no session cookie exists after you close the tab."
+        }
+      ]
+    },
+    {
+      "id": "what-the-browser-keeps",
+      "title": "What the browser keeps",
+      "body": "The code list opens with the same columns on any visit. A small local preference record lets the browser remember how you like the pages to look, and nothing in it identifies you.",
+      "items": [
+        {
+          "title": "A display preference",
+          "body": "One small local record holds a display setting, not a name, not a code you typed and not a row you opened."
+        },
+        {
+          "title": "Where it lives",
+          "body": "It stays in this browser on this device and is sent to nobody; clearing site data removes it."
+        },
+        {
+          "title": "What the log keeps",
+          "body": "Server logs record the request that delivered a page, never the status you had open on it."
+        }
+      ]
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "No third-party advertising network, tag manager or embedded player is loaded by these pages. The links to a source leave the site only when you click one, and the page on the other end follows its own notice.",
+      "items": [
+        {
+          "title": "Links you click",
+          "body": "Opening a source link takes you to that site, which may set its own cookies under its own notice."
+        },
+        {
+          "title": "If that ever changes",
+          "body": "Were a service added that sets something, this page would say which one before it went live."
+        }
+      ]
+    },
+    {
+      "id": "clearing-what-is-kept",
+      "title": "Clearing what is kept",
+      "body": "To remove the preference record, clear this site's data in your browser settings; the code list still loads in its default view. A message sent through the [contact page's](/contact/) form carries only what you type in it, and its handling is set out in the privacy policy.",
+      "items": [
+        {
+          "title": "Effect of clearing",
+          "body": "The next visit starts from the default view, which is the view a first-time visitor gets."
+        },
+        {
+          "title": "What stays on the page",
+          "body": "Clearing the preference record stops the pages opening the way you left them, and nothing else changes."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "Who can I ask about data and privacy?",
-      "answer": "Send a question through the form on the contact page and it goes to the site's owner."
+      "question": "Do I have to accept cookies to read the code list?",
+      "answer": "No. There is no consent banner because there is nothing to consent to: no cookie is set for tracking, advertising or analytics. The list opens in your browser with no choice to make first."
+    },
+    {
+      "question": "Does the code list load from another site?",
+      "answer": "No. The code table is delivered from this site itself, and its source links only open another page when you click them. Reading a row therefore sets no cookie from an outside host."
+    },
+    {
+      "question": "Does the site follow me from one page to the next?",
+      "answer": "No. Nothing here builds a profile of which pages you read. The only thing kept between pages is the display preference described above, held in this browser and visible to no one else."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Policy — Codes Bizarre Run",
+    "@type": "WebPage",
+    "name": "Cookies Notice — Codes Bizarre Run",
+    "description": "Codes Bizarre Run sets no advertising cookies and no analytics cookies: what the browser keeps on this fan reference, and how to clear it.",
     "url": "https://site.example/cookies/",
-    "author": {
-      "@type": "Organization",
-      "name": "Codes Bizarre Run"
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Codes Bizarre Run",
+      "url": "https://site.example/"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Codes Bizarre Run"
-    },
-    "dateModified": "2026-12-22",
-    "isPartOf": {
-      "@type": "WebSite",
       "name": "Codes Bizarre Run",
       "url": "https://site.example/"
     }

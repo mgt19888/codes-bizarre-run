@@ -1,0 +1,332 @@
+{
+  "title": "A Bizarre Run on Roblox — What It Is, Codes & Stands",
+  "description": "A Bizarre Run is a Roblox game on update 6. What it is, why the code list reads Unconfirmed on 2026-12-22, how a row is verified, and what Stands are.",
+  "h1": "A Bizarre Run on Roblox: what it is",
+  "heroText": "A Bizarre Run is a Roblox game built around Stands, the summoned stand-ins that carry each round, and it is honest to say this page has no confirmed code text for it yet. Every row on the list reads Unconfirmed, last checked 2026-12-22, because the code's text has not been seen working in the live game. Nothing here is borrowed from another JoJo game to fill the gap.",
+  "ctas": [
+    {
+      "label": "See the full code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-bizarre-run",
+      "title": "What A Bizarre Run is",
+      "body": "A Bizarre Run is a Roblox experience whose rounds run on Stands, the summoned stand-ins that fight for a player; a Stand tier list is the usual next thing people search after the game itself. The listing read on 2026-12-22 showed 93,668,433 visits, about 2,490 players playing at that moment, and 240,616 favourites.",
+      "items": [
+        {
+          "title": "Update 6",
+          "body": "The game's own listing calls the current build A Bizarre Run (UPD 6), so update 6 is the build anyone searching for codes is playing."
+        },
+        {
+          "title": "Like milestone",
+          "body": "The game's description reads \"500K LIKES FOR A NEW CODE!\" — a promise of a code when the like count hits that mark, with no reward named in advance."
+        },
+        {
+          "title": "The official group",
+          "body": "The group is where the game also announces. Its public listing showed 628,341 members in late 2026, and joining is free and stays with the game."
+        },
+        {
+          "title": "Older builds",
+          "body": "Players still ask after the update 3 codes; that build's list is not on this site, and no code from a past build is carried forward as if it still worked."
+        },
+        {
+          "title": "Uncertain rounds",
+          "body": "Rounds, bosses and how a Stand is unlocked are not facts any named source on this site confirms yet, so they are left unstated rather than guessed."
+        }
+      ]
+    },
+    {
+      "id": "code-list-state",
+      "title": "Why the code list is Unconfirmed",
+      "body": "One row is all the list has held since it was checked on 2026-12-22: no code text confirmed yet, reward not confirmed. The row is the honest state of the whole list, not a placeholder for codes that will be filled in later.",
+      "items": [
+        {
+          "title": "What the box says",
+          "body": "The Code column reads \"No code text confirmed yet\", so there is nothing to copy here and nothing implied by its absence."
+        },
+        {
+          "title": "Why it is not blank",
+          "body": "A blank box reads like the site forgot to look; a labelled row shows the check was made on a date and came back with nothing confirmed."
+        }
+      ],
+      "table": {
+        "caption": "The whole code list on 2026-12-22 (1 row)",
+        "columns": [
+          "Code",
+          "Status",
+          "What it gives",
+          "Last checked",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "No code text confirmed yet",
+              "Unconfirmed",
+              "Not confirmed",
+              "2026-12-22",
+              "[Roblox games API listing](https://games.roblox.com/v1/games?universeIds=9867225552)"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "a-bizarre-run-code-state-2026-12-22",
+            "evidenceRefs": [
+              "ev_028"
+            ],
+            "observedAt": "2026-12-22",
+            "sourceUrl": "https://games.roblox.com/v1/games?universeIds=9867225552"
+          }
+        ],
+        "lastCheckedAt": "2026-12-22"
+      }
+    },
+    {
+      "id": "how-a-row-is-verified",
+      "title": "How a row is verified",
+      "body": "A row earns a status only when the code has been opened in the live game on a dated check, and the claim is the status, the last-checked date and the source link, nothing more. This is what keeps a borrowed code from sitting on the list as if it worked.",
+      "steps": [
+        {
+          "title": "Make the row local",
+          "body": "One row per code, with the status, what it gives, its last-checked date and one openable source link."
+        },
+        {
+          "title": "Open the code in the game",
+          "body": "Type the code text in a live server and note the date. What the game answers on that date is the whole record."
+        },
+        {
+          "title": "Apply the 7-day rule",
+          "body": "A Working label is on a shelf life. Anything not re-checked within 7 days drops back to Unconfirmed rather than resting on trust."
+        },
+        {
+          "title": "Log the drop",
+          "body": "A code the game rejects moves to Expired, with the date and the reason kept beside it so a missed code reads differently from a closed one."
+        }
+      ]
+    },
+    {
+      "id": "status-labels",
+      "title": "What the three status labels mean",
+      "body": "Every row carries one of three labels, and a label can also change without the code being opened in the live game: a Working label not re-checked within 7 days drops back to Unconfirmed.",
+      "items": [
+        {
+          "title": "Working",
+          "body": "Seen accepted by the game on the last-checked date, and only while that check is under 7 days old."
+        },
+        {
+          "title": "Expired",
+          "body": "The game rejected it on the check; the row keeps the reason so you can tell a missed code from a closed event."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "No source shows it working — equal to missing, not a hint, so treat it as unavailable."
+        }
+      ]
+    },
+    {
+      "id": "redeem-steps",
+      "title": "How to redeem a code",
+      "body": "Codes go in through the game's own menu, with the button names the official listing uses. Three taps and you are done.",
+      "steps": [
+        {
+          "title": "Open the menu",
+          "body": "Start A Bizarre Run, open the in-game menu button, then tap Redemption. Codes are entered there and nowhere else."
+        },
+        {
+          "title": "Paste the code",
+          "body": "Paste the code text, mind the capitals, and confirm. The game answers Accepted or refuses it."
+        },
+        {
+          "title": "Read the reward",
+          "body": "Read what the game hands over. That reward is the only thing that settles what a code gives."
+        }
+      ]
+    },
+    {
+      "id": "stands",
+      "title": "Stands and what players look for",
+      "body": "A Stand is the summoned partner a player fights with, and hunting one is the main thing players look for after codes. No source this site can open publishes per-Stand numbers yet, so none are listed here.",
+      "items": [
+        {
+          "title": "What gets compared",
+          "body": "Players compare a Stand's damage, speed and range before choosing one, and weight a rarity label against how easy it is to pull."
+        },
+        {
+          "title": "How a list gets ranked",
+          "body": "A tier list is a player ranking, not a published stat sheet. The game's own listing places the build at update 6, where any roster change would land."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where these facts come from",
+      "body": "This page is a fan reference, independent of the game's developer, and sits beside the [code list, statuses and sources](/). Every fact above rests on one dated read on 2026-12-22; a row with no source behind it reads Unconfirmed, including the single row on the list.",
+      "items": [
+        {
+          "title": "Roblox games API listing",
+          "body": "The universe listing for the game, at its own URL: the build name, the visits, favourites and play counts, the description line and the update timestamps."
+        },
+        {
+          "title": "The official Roblox group",
+          "body": "The game's group page, read for its member count and for where announcements land."
+        },
+        {
+          "title": "A source link per row",
+          "body": "Each row's source link opens the page a claim was read from, so a reader can check it before typing a code."
+        },
+        {
+          "title": "Nothing else",
+          "body": "No wiki row, no video and no other game's code has been copied in. Spotted a code that belongs on the list? Message the site through the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is A Bizarre Run?",
+      "answer": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. Its listing read on 2026-12-22 showed 93,668,433 visits, about 2,490 players in the game at that moment and 240,616 favourites. The current build is labelled A Bizarre Run (UPD 6)."
+    },
+    {
+      "question": "Does A Bizarre Run have working codes right now?",
+      "answer": "Not one that this site can confirm. The list holds a single row reading Unconfirmed, last checked 2026-12-22, because no code text has been seen working in the live game. When a code is confirmed, the home list carries it with a date."
+    },
+    {
+      "question": "What is the 500K likes code?",
+      "answer": "The game's own description reads \"500K LIKES FOR A NEW CODE!\", which promises a code when the like count passes that mark. It does not name the code or the reward, so neither is written here."
+    },
+    {
+      "question": "How do I redeem a code in A Bizarre Run?",
+      "answer": "Open the game, tap the in-game menu button, tap Redemption, paste the code exactly with capitals as written, and confirm. The game answers Accepted or refuses it. The reward it then shows is the only confirmation of what the code gives."
+    },
+    {
+      "question": "Why does a code say Expired?",
+      "answer": "Expired means the game rejected the code on the date it was checked. The row keeps that date and the reason so you can tell a code you missed from one whose event has closed. Only an accepted check, under 7 days old, earns Working."
+    },
+    {
+      "question": "Is there a Stand tier list here?",
+      "answer": "No tier list and no Stand data are published here yet, because this site can open no source that confirms them. Players searching a Stand tier list should treat any list they find as a player ranking rather than a published sheet of numbers."
+    },
+    {
+      "question": "Is this site official?",
+      "answer": "No. Codes Bizarre Run is an unofficial fan reference run by its owner, with no affiliation to or endorsement from the game's developer. It does not ask for a Roblox password or any account login, and a code is typed in the game, never here."
+    },
+    {
+      "question": "Where does the code list update first?",
+      "answer": "The home page carries the whole code list, its statuses and its last-checked date. When a code is checked, that list shows its status and source link the same day."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/a-bizarre-run/#article",
+        "headline": "A Bizarre Run on Roblox: what it is",
+        "description": "A Bizarre Run is a Roblox game on update 6. What it is, why the code list reads Unconfirmed on 2026-12-22, how a row is verified, and what Stands are.",
+        "inLanguage": "en",
+        "dateModified": "2026-12-22",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://site.example/a-bizarre-run/"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/a-bizarre-run/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "A Bizarre Run",
+            "item": "https://site.example/a-bizarre-run/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/a-bizarre-run/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is A Bizarre Run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. Its listing read on 2026-12-22 showed 93,668,433 visits, about 2,490 players in the game at that moment and 240,616 favourites. The current build is labelled A Bizarre Run (UPD 6)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does A Bizarre Run have working codes right now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not one that this site can confirm. The list holds a single row reading Unconfirmed, last checked 2026-12-22, because no code text has been seen working in the live game. When a code is confirmed, the home list carries it with a date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the 500K likes code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The game's own description reads \"500K LIKES FOR A NEW CODE!\", which promises a code when the like count passes that mark. It does not name the code or the reward, so neither is written here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I redeem a code in A Bizarre Run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open the game, tap the in-game menu button, tap Redemption, paste the code exactly with capitals as written, and confirm. The game answers Accepted or refuses it. The reward it then shows is the only confirmation of what the code gives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a code say Expired?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expired means the game rejected the code on the date it was checked. The row keeps that date and the reason so you can tell a code you missed from one whose event has closed. Only an accepted check, under 7 days old, earns Working."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a Stand tier list here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No tier list and no Stand data are published here yet, because this site can open no source that confirms them. Players searching a Stand tier list should treat any list they find as a player ranking rather than a published sheet of numbers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site official?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Codes Bizarre Run is an unofficial fan reference run by its owner, with no affiliation to or endorsement from the game's developer. It does not ask for a Roblox password or any account login, and a code is typed in the game, never here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does the code list update first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The home page carries the whole code list, its statuses and its last-checked date. When a code is checked, that list shows its status and source link the same day."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#FFD028"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="34" font-weight="700" letter-spacing="0.5" fill="#0B1538">CBR</text>
-</svg>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="-64.897 -42.667 597.333 597.333"><path d='M363.5 148.5A152 152 0 1 0 363.5 363.5' fill='none' stroke='#FFD028' stroke-width='64' stroke-linecap='round'/><circle cx='256' cy='256' r='52' fill='#35D07F'/></svg>

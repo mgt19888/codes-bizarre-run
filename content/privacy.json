@@ -1,60 +1,78 @@
 {
   "title": "Privacy Policy — Codes Bizarre Run",
-  "description": "What Codes Bizarre Run keeps and what it never asks for, how reader counts work, and how to reach the owner about your data.",
+  "description": "What Codes Bizarre Run stores when you read a page or send a message, why it keeps it, and how to ask for it to be deleted.",
   "h1": "Privacy Policy — Codes Bizarre Run",
-  "heroText": "Codes Bizarre Run is a static reference page for A Bizarre Run codes. There is no account and there is no profile: you read the code table and the redeem steps as an anonymous visitor, and the only thing you can send is a message.",
+  "heroText": "Codes Bizarre Run is an unofficial fan reference for A Bizarre Run codes. This page says what the site keeps about a visitor, and it is short because the site keeps very little.",
   "ctas": [
     {
-      "label": "Read the terms of service",
-      "href": "/terms/",
-      "primary": false
+      "label": "Back to the code list",
+      "href": "/",
+      "primary": true
     }
   ],
   "sections": [
     {
-      "id": "privacy",
+      "id": "what-is-kept",
       "title": "What the site keeps",
-      "body": "This policy covers the data the site holds, and it is short because the list is short. Read the [terms of service](/terms/) beside it; the two together are the whole agreement.",
+      "body": "The site is public reading, so it asks nothing of a visitor. There is no sign-up, no login and no payment on Codes Bizarre Run.",
       "items": [
         {
-          "title": "What you give the site",
-          "body": "Only what you type into the message form: your words and whatever details you choose to include. It is read to answer you or correct a row."
+          "title": "Request logs",
+          "body": "The hosting provider keeps ordinary request records — IP address, user agent, page, time — for security and troubleshooting."
         },
         {
-          "title": "What is never asked for",
-          "body": "No account, no password, no Roblox credentials and no payment details. Reading a code never requires signing in."
+          "title": "Messages",
+          "body": "A message typed into the contact form is stored so the owner can read and answer it."
         },
         {
-          "title": "Where the page runs",
-          "body": "The code table, the status legend and the redeem steps are static pages loaded straight to your browser. Nothing you do on them is sent back to be stored."
-        },
-        {
-          "title": "Reader counts",
-          "body": "The site may count page views and how often a code is copied, as page totals rather than per-person records. They do not identify you."
-        },
-        {
-          "title": "Cookies",
-          "body": "No advertising or tracking cookies are used. A cookie is set only if a feature of the page needs it to work, and you can clear this site's cookies in your browser at any time."
-        },
-        {
-          "title": "Your rights",
-          "body": "Write through the [contact page](/contact/) to ask what a message you sent holds, or to have it deleted. Name the message and the address you sent it from."
-        },
-        {
-          "title": "Children",
-          "body": "Roblox players of all ages read this site. Nothing that identifies a visitor is collected, and a message from a younger reader is treated like any other."
+          "title": "Nothing sold",
+          "body": "No visitor data is sold, and no third-party advertising network runs on the site."
         }
       ]
     },
     {
-      "id": "cookie-choices",
-      "title": "Cookies and consent",
-      "body": "There is nothing to consent to, because nothing on this site tracks you between pages. If you want a clean start, clearing this site's cookies in your browser removes anything the page set."
+      "id": "what-this-site-does-not-do",
+      "title": "What the site does not do",
+      "body": "Codes Bizarre Run never asks for a Roblox password, a login code or payment details, and the forms on this site collect neither. A code is typed in the game, not here. Any message claiming otherwise is not from this site.",
+      "items": [
+        {
+          "title": "No card details",
+          "body": "Because nothing is sold here, no card or billing detail is ever requested."
+        },
+        {
+          "title": "No accounts",
+          "body": "Nothing on the site sets a password for a visitor or holds a profile."
+        }
+      ]
     },
     {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "your-choices",
+      "title": "Your choices and deletion",
+      "body": "A visitor can ask for a message to be deleted, or ask what was stored, by sending a message through the [contact page](/contact/) with the subject and the approximate date. Write from the same address you used before, so the stored message can be matched and removed.",
+      "items": [
+        {
+          "title": "Correct a row",
+          "body": "A correction to a code row is made on the page it belongs to, not in your data."
+        }
+      ]
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/privacy/#page",
+        "name": "Privacy Policy — Codes Bizarre Run",
+        "description": "What Codes Bizarre Run stores when you read a page or send a message, why it keeps it, and how to ask for it to be deleted.",
+        "inLanguage": "en",
+        "url": "https://site.example/privacy/",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Codes Bizarre Run",
+          "url": "https://site.example/"
+        }
+      }
+    ]
+  }
 }

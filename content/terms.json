@@ -1,60 +1,122 @@
 {
-  "title": "Terms of Service — Codes Bizarre Run",
-  "description": "Terms of Service for Codes Bizarre Run: data practices, commitments, and how to reach the operator.",
-  "h1": "Terms of Service",
-  "heroText": "This page states the terms of service for Codes Bizarre Run. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Terms of Use — Codes Bizarre Run",
+  "description": "How Codes Bizarre Run publishes A Bizarre Run code status: an unofficial, independent fan reference with no affiliation to the developer.",
+  "h1": "Terms of Use — Codes Bizarre Run",
+  "heroText": "Codes Bizarre Run is an independent fan reference for the Roblox game A Bizarre Run. By using these pages you accept what follows: read the list for yourself, check the status of a row before you act on it, send corrections through the contact page, and know that the game and its name belong to their developer.",
+  "ctas": [
+    {
+      "label": "Message us through the contact form",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "This is an unofficial fan reference for A Bizarre Run on Roblox, run by its owner. It holds no affiliation with, sponsorship from, or endorsement by the developer of the game, and the game name appears here to describe the subject of a page.",
+      "items": [
+        {
+          "title": "Independent, not official",
+          "body": "No page on Codes Bizarre Run speaks for the developer, and nothing here is approved, supplied or paid for by them."
+        },
+        {
+          "title": "The game's name is used descriptively",
+          "body": "A Bizarre Run, Roblox and any other name or logo belong to their respective owners. Naming them here tells you which game a page is about."
+        }
+      ]
     },
     {
-      "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "id": "what-the-pages-publish",
+      "title": "What these pages publish",
+      "body": "Each code row carries one status label and the date it was last checked, and every row links to the source it was read from. A row reads Unconfirmed until someone has seen that code text work in the live game.",
+      "items": [
+        {
+          "title": "No invented codes",
+          "body": "When the publisher has said nothing about a code, the list says so rather than filling the gap with a guess."
+        },
+        {
+          "title": "Correcting a row",
+          "body": "If a row is out of date, the [contact page](/contact/) takes the correction; a status label and a fresh source link are what we can act on."
+        }
+      ]
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "id": "no-promise-a-code-works",
+      "title": "No promise a code works",
+      "body": "These pages record what could be checked, not a guarantee that a code text will go through when you type it. Code redemption happens inside Roblox, in the game's own code menu, and a label here cannot make a code valid.",
+      "items": [
+        {
+          "title": "Status labels are information, not a promise",
+          "body": "Unconfirmed means no code text has been confirmed yet; it never means a code is safe to spend your time on without checking."
+        },
+        {
+          "title": "Your account stays with you",
+          "body": "This site never asks for your Roblox login, your password or a redemption of a code on your behalf, and you should not type them into any page that asks."
+        }
+      ]
     },
     {
-      "id": "termination",
-      "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it."
+      "id": "using-the-pages",
+      "title": "Using the pages",
+      "body": "Read the codes, the status legend and the guide for your own play, and share links to them freely. Do not scrape the site, bulk-copy its tables, or republish it as your own reference.",
+      "items": [
+        {
+          "title": "Linking back",
+          "body": "Quoting one row with a link to the page you took it from is welcome; republishing the whole list is not."
+        },
+        {
+          "title": "Automated use",
+          "body": "Requests that hammer the pages or copy the dataset for a competing site go against these terms."
+        }
+      ]
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "changes-and-questions",
+      "title": "Changes to these terms",
+      "body": "These terms can change as the site adds rows or pages, and the wording in force is the wording on this page. If any of it is unclear, ask through the [contact page](/contact/), which carries the site's own message form.",
+      "items": [
+        {
+          "title": "How a change shows up",
+          "body": "A newer wording replaces this one on the same path, with no separate notice to track."
+        },
+        {
+          "title": "Where to ask",
+          "body": "The message form on the contact page is the only way to reach the site; nothing about reachability is promised anywhere else."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I republish the code list on my own site?",
+      "answer": "No. Link to a page instead and quote one row with its status label and the date it was last checked. Copying the tables or scraping the list for a competing reference goes against these terms, and the link tells your readers where the status came from."
     },
     {
-      "id": "terms",
-      "title": "Terms",
-      "body": "By using Codes Bizarre Run you agree to these terms. If you do not agree, please stop using the site. The site is free to use and needs no account; you can stop using it at any time without telling anyone."
+      "question": "Does this site ever need my Roblox details?",
+      "answer": "Never. Codes Bizarre Run holds no sign-in, takes no password and cannot redeem a code for you. Code redemption happens inside Roblox with your own account, so any page that asks for your login is not this one."
     },
     {
-      "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
-    },
-    {
-      "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Codes Bizarre Run or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
-    },
-    {
-      "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "question": "What happens to a correction I send?",
+      "answer": "It is read by the site's owner and used to re-check the row. If the source confirms your correction, the status label and the last-checked date on that row change, and the older screenshot you may have taken no longer matches the page."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Terms of Service",
-    "dateModified": "2026-12-22"
+    "name": "Terms of Use — Codes Bizarre Run",
+    "description": "An unofficial, independent fan reference: how Codes Bizarre Run publishes A Bizarre Run code status.",
+    "url": "https://site.example/terms/",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Codes Bizarre Run",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run",
+      "url": "https://site.example/"
+    }
   }
 }

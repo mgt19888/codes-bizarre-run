@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T17:09:44.102Z",
+  "updatedAt": "2026-12-22T22:41:22.385Z",
   "assets": {
+    "/images/friends-phone-dark.jpg": {
+      "path": "/images/friends-phone-dark.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Two smiling women stand close together, looking at a light-colored smartphone held by the woman on the left, against a plain light background.",
+      "subjectTags": [
+        "two-women",
+        "smartphone",
+        "smiling",
+        "shared-screen",
+        "indoor",
+        "portrait"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T22:41:22.385Z",
+      "sourceEtag": "b41cb3ed61d2f4978d0f880861551648"
+    },
+    "/images/hand-typing-code.jpg": {
+      "path": "/images/hand-typing-code.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A hand holds a smartphone upright while a thumb rests near the on-screen keyboard; a chat message is being composed on the lit display.",
+      "subjectTags": [
+        "smartphone",
+        "hand",
+        "typing",
+        "messaging",
+        "keyboard",
+        "low-light"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T22:41:22.385Z",
+      "sourceEtag": "6d22c1c961cfe9a34233f05b6142f74e"
+    },
     "/images/home-hero.png": {
       "path": "/images/home-hero.png",
       "width": 1880,
@@ -29,6 +85,34 @@
       "annotatedAt": "2026-12-22T17:09:44.102Z",
       "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
     },
+    "/images/phone-night-list.jpg": {
+      "path": "/images/phone-night-list.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "In a purple-lit room, a girl stands against a wall holding a phone that lights her face; a blurred person occupies the foreground.",
+      "subjectTags": [
+        "girl",
+        "smartphone",
+        "purple-lighting",
+        "foreground-figure",
+        "low-light",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T22:41:22.385Z",
+      "sourceEtag": "8a82ef6a05c883a0f027ec3f27d2d83c"
+    },
     "/images/redeem-phone-hand.jpg": {
       "path": "/images/redeem-phone-hand.jpg",
       "width": 1733,
@@ -55,9 +139,36 @@
       "annotator": "vlm",
       "annotatedAt": "2026-12-22T17:09:44.102Z",
       "sourceEtag": "5ab437eb63958d5118e0a3f5fe143d34"
+    },
+    "/images/site-atmosphere.png": {
+      "path": "/images/site-atmosphere.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A young child in a light shirt leans over a dark table and reaches toward square tiles, with a tablet in a pink case behind them.",
+      "subjectTags": [
+        "child",
+        "tablet",
+        "tiles",
+        "tabletop",
+        "indoor",
+        "learning"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-22T22:41:22.385Z",
+      "sourceEtag": "9e2e97f99d83c04ea2873d0ec2228bf1"
     }
   },
   "vision": {
-    "lastVlmSuccessAt": "2026-12-22T17:09:44.102Z"
+    "lastVlmSuccessAt": "2026-12-22T22:41:22.385Z"
   }
 }
