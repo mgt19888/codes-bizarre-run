@@ -101,6 +101,13 @@ img {
   padding-inline: clamp(18px, 4vw, 40px);
 }
 
+.page-main > .wrap {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
 .page-main {
   padding-bottom: clamp(48px, 7vw, 88px);
 }
@@ -743,10 +750,7 @@ img {
 
 .section-figure,
 .guide-figure {
-  margin: 4px 0 0;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--surface);
+  margin: 8px 0 0;
   max-width: 100%;
 }
 
@@ -757,6 +761,7 @@ img {
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  border-radius: 12px;
 }
 
 .section-figure svg,
@@ -764,11 +769,12 @@ img {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 12px;
 }
 
 .section-figure figcaption,
 .guide-figure figcaption {
-  padding: 10px 14px 12px;
+  padding: 10px 0 0;
   font-size: 0.875rem;
   line-height: 1.5;
   color: var(--text-muted);
@@ -1289,7 +1295,6 @@ img {
 @media (max-width: 560px) {
   .site-header-inner {
     gap: 10px;
-    padding-inline: 14px;
   }
 
   .brand-name {
