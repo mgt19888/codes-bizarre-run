@@ -33,6 +33,7 @@ const primary = {
   toolIntro: "This is the whole list right now.",
   searchLabel: "Search codes",
   searchPlaceholder: "Code text or status",
+  filterSubmit: "Filter codes",
   statusLabel: "Status",
   statusAll: "All statuses",
   statusWorking: "Working",

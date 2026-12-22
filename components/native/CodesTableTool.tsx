@@ -33,6 +33,7 @@ export function CodesTableTool({
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<StatusKey>("all");
   const [tooLong, setTooLong] = useState(false);
+  const [engaged, setEngaged] = useState(false);
 
   const visible = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -44,6 +45,7 @@ export function CodesTableTool({
   }, [rows, query, status]);
 
   const active = query.trim().length > 0 || status !== "all";
+  const state = engaged || active ? "success" : "idle";
   const total = rows.length;
   const shown = visible.length;
   const statusLabels: Record<string, string> = {
@@ -61,9 +63,16 @@ export function CodesTableTool({
       className="scoreboard-tool"
       data-capability="codes-table"
       data-operation="filter"
-      data-state={active ? "filtered" : "idle"}
+      data-state={state}
     >
-      <div className="scoreboard-controls">
+      <form
+        className="scoreboard-controls"
+        role="search"
+        onSubmit={(event) => {
+          event.preventDefault();
+          setEngaged(true);
+        }}
+      >
         <div className="field">
           <label htmlFor={searchId}>{t.searchLabel}</label>
           <input
@@ -81,6 +90,7 @@ export function CodesTableTool({
               const next = event.target.value;
               setTooLong(next.length > MAX_QUERY);
               setQuery(next.slice(0, MAX_QUERY));
+              setEngaged(true);
             }}
           />
           {tooLong ? (
@@ -94,7 +104,10 @@ export function CodesTableTool({
           <select
             id={statusId}
             value={status}
-            onChange={(event) => setStatus(event.target.value as StatusKey)}
+            onChange={(event) => {
+              setStatus(event.target.value as StatusKey);
+              setEngaged(true);
+            }}
           >
             <option value="all">{t.statusAll}</option>
             <option value="working">{t.statusWorking}</option>
@@ -102,9 +115,12 @@ export function CodesTableTool({
             <option value="unconfirmed">{t.statusUnconfirmed}</option>
           </select>
         </div>
-      </div>
+        <button type="submit" className="ss-primary scoreboard-submit" data-jtbd-action="filter">
+          {t.filterSubmit}
+        </button>
+      </form>
 
-      <div className="result-area" data-tool-output aria-live="polite">
+      <div className="result-area" data-tool-output data-state={state} aria-live="polite">
         <p className="result-meta">
           {active ? formatMessage(t.codesLoaded, { shown, total }) : countText}
         </p>
@@ -156,7 +172,23 @@ export function CodesTableTool({
             </table>
           </div>
         ) : (
-          <p className="empty-state">{total === 0 ? t.emptyNoRows : t.emptyNoMatch}</p>
+          <div className="empty-actions">
+            <p className="empty-state">{total === 0 ? t.emptyNoRows : t.emptyNoMatch}</p>
+            {active ? (
+              <button
+                type="button"
+                className="ss-secondary scoreboard-clear"
+                onClick={() => {
+                  setQuery("");
+                  setStatus("all");
+                  setTooLong(false);
+                  setEngaged(false);
+                }}
+              >
+                {t.clearSearch}
+              </button>
+            ) : null}
+          </div>
         )}
       </div>
     </div>

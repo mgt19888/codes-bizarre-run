@@ -4,7 +4,7 @@
 // look is this recipe and the styles its engineer writes. Rules that fetch,
 // execute or cover the page are not allowed in it.
 export const recipeStyles: string = `
-:root{--background:#152A86;--surface:#0B1538;--surface-2:#101F58;--text:#F4F1E4;--text-quiet:#C9D0EE;--text-meta:#A7B1DA;--accent:#FFD028;--accent-hi:#FFE06A;--accent-lo:#E5B91F;--on-accent:#0B1538;--secondary:#E23D4E;--line:rgba(244,241,228,.22);--status-working:#35D07F;--status-expired:#FF6A5E;--status-unconfirmed:#AEB8DC;--radius:10px;--radius-sm:6px;--font-display:'Anton','Arial Narrow',Impact,sans-serif;--font-text:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--ease:cubic-bezier(.2,0,.15,1)}
+:root{--background:#152A86;--surface:#0B1538;--surface-2:#101F58;--text:#F4F1E4;--text-quiet:#C9D0EE;--text-meta:#A7B1DA;--accent:#FFD028;--accent-hi:#FFE06A;--accent-lo:#E5B91F;--on-accent:#0B1538;--secondary:#E23D4E;--line:rgba(244,241,228,.22);--line-strong:rgba(244,241,228,.55);--status-working:#35D07F;--status-expired:#FF6A5E;--status-unconfirmed:#AEB8DC;--radius:10px;--radius-sm:6px;--font-display:'Anton','Arial Narrow',Impact,sans-serif;--font-text:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--ease:cubic-bezier(.2,0,.15,1)}
 html,body{background:var(--background);color:var(--text)}
 body{font-family:var(--font-text);-webkit-font-smoothing:antialiased;margin:0}
 *{box-sizing:border-box}
@@ -24,7 +24,7 @@ a:hover{color:var(--accent-hi)}
 .ss-hero-intro{color:var(--text)}
 .ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius)}
 .ss-tool label,.ss-field-label{color:var(--text-quiet);font-family:var(--font-text);font-weight:700}
-input[type=text],input[type=email],input[type=search],select,textarea,.ss-field-control{background:var(--surface-2);color:var(--text);border:2px solid var(--line);border-radius:var(--radius-sm);min-height:44px;font-family:var(--font-text);appearance:none;width:100%;padding:10px 12px;font-size:16px}
+input[type=text],input[type=email],input[type=search],select,textarea,.ss-field-control{background:var(--surface-2);color:var(--text);border:2px solid var(--line-strong);border-radius:var(--radius-sm);min-height:44px;font-family:var(--font-text);appearance:none;width:100%;padding:10px 12px;font-size:16px}
 input:hover,select:hover,textarea:hover{border-color:var(--text-quiet)}
 input:focus-visible,select:focus-visible,textarea:focus-visible{border-color:var(--accent);outline:3px solid var(--accent);outline-offset:2px}
 ::placeholder{color:var(--text-meta)}
@@ -95,7 +95,9 @@ kbd{background:var(--surface-2);border:2px solid var(--line);border-radius:4px;p
 .scoreboard-title{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0}
 .scoreboard-sub{margin:0;color:var(--text-quiet);font-size:15px;line-height:1.5;max-width:70ch}
 .scoreboard-tool{display:grid;gap:14px;min-width:0}
-.scoreboard-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,220px);gap:12px;align-items:end}
+.scoreboard-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,220px) auto;gap:12px;align-items:end}
+.scoreboard-submit{white-space:nowrap}
+.empty-actions{display:grid;gap:10px;justify-items:start}
 .field{display:grid;gap:6px;min-width:0}
 .field label{font-size:14px;font-weight:700;color:var(--text-quiet)}
 .field-hint{margin:0;font-size:13px;color:var(--text-meta)}
