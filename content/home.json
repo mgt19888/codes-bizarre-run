@@ -135,6 +135,114 @@
       ]
     },
     {
+      "id": "redeem-today",
+      "title": "Redeeming with the list as it stands today",
+      "body": "Today the list holds one row and it reads Unconfirmed, so there is no code text on this page to type into the game. Redeeming works the same way it always does: read the row first, then open A Bizarre Run's own Redemption menu.",
+      "steps": [
+        {
+          "title": "Look at the Code column first",
+          "body": "The single row reads \"No code text confirmed yet\". A row only prints text once a source shows the game accepting it, so today there is nothing to copy from this list."
+        },
+        {
+          "title": "Open the Redemption menu in the game",
+          "body": "Start A Bizarre Run, open the in-game menu and tap Redemption. That menu is the only place a code is entered, and no third-party page needs your Roblox account."
+        },
+        {
+          "title": "Come back when a row stops reading Unconfirmed",
+          "body": "Once a confirmed code is listed, copy the code text exactly as the row prints it, capitals included, and paste it into that same field."
+        }
+      ]
+    },
+    {
+      "id": "redeem-field",
+      "title": "What the Redemption field takes: typed, pasted, spaces, capitals",
+      "body": "The field is a plain text box inside the game's Redemption menu. It takes the code text exactly as the row prints it — capitals included, no extra spaces — and it is the game, not this page, that answers Accepted or refuses it.",
+      "items": [
+        {
+          "title": "Capitals matter",
+          "body": "A code written in lower case is refused the same as a wrong code, so keep the capitals the row uses."
+        },
+        {
+          "title": "Spaces and stray characters",
+          "body": "Take the code text only, with no leading or trailing space and no punctuation. Extra spaces make the entry a different string."
+        },
+        {
+          "title": "If the field ignores your paste",
+          "body": "Type the characters by hand rather than pasting. Nothing here or in the game asks for a password or a login code."
+        }
+      ]
+    },
+    {
+      "id": "redeem-worked-attempt",
+      "title": "A worked attempt with a row that reads Unconfirmed",
+      "body": "The worked example is the list's real single row, checked 2026-12-22: Code reads \"No code text confirmed yet\", Status reads Unconfirmed, What it gives reads Not confirmed, Last checked is 2026-12-22, and the source is the Roblox game listing. Here is what that row turns into when you go to redeem.",
+      "steps": [
+        {
+          "title": "Search the table for the code you found elsewhere",
+          "body": "Type that code into the Search codes box in the [code table](#codes-table) and set Status to Unconfirmed. No row appears, because no row carries that code text."
+        },
+        {
+          "title": "Read what the label tells you",
+          "body": "A row labelled Unconfirmed means no source shows the code working — it reads as unavailable, not as promising. Nothing on the list is labelled Working on 22 December 2026, so the list has no code it can stand behind."
+        },
+        {
+          "title": "Decide what to do next",
+          "body": "The honest result today is that there is nothing on this list to paste. A code from another JoJo game or from a comment is not carried over until the game itself answers it."
+        },
+        {
+          "title": "What would change the row",
+          "body": "If you type a code into Redemption in the game and it is accepted, send the code text and the reward the game showed through the [contact page](/contact/). The row moves out of Unconfirmed only on that kind of dated check."
+        }
+      ]
+    },
+    {
+      "id": "working-row-preview",
+      "title": "What a Working row will look like once one is confirmed",
+      "body": "No row is Working as of 2026-12-22. When a source shows the game accepting a code, the row changes shape like this, and the same three things are what you read before pasting:",
+      "items": [
+        {
+          "title": "Status: Working",
+          "body": "The game accepted the code on the last checked date. The label is not kept on trust: a Working row not rechecked within 7 days drops to the out-of-date status."
+        },
+        {
+          "title": "What it gives",
+          "body": "Named only after the game shows the reward. Until then the row reads Not confirmed, as the single row does today."
+        },
+        {
+          "title": "Last checked",
+          "body": "The date the code was opened in the live game, printed on the row and read against the 7-day rule."
+        },
+        {
+          "title": "Source",
+          "body": "One openable link to the page the claim was read from, so you can check it before typing the code."
+        }
+      ]
+    },
+    {
+      "id": "read-last-checked",
+      "title": "Read the Last checked column before you paste",
+      "body": "Every row carries the date it was last rechecked, and that date is the only thing that says whether the row is still current. The whole list was last checked on 2026-12-22, and [what each code status means](#status-legend) is defined once, beside the table.",
+      "items": [
+        {
+          "title": "More than 7 days old? Treat it as unavailable",
+          "body": "A Working label not rechecked within 7 days drops back to the out-of-date status, so check the date before trusting a row."
+        },
+        {
+          "title": "Check the source link too",
+          "body": "Open the source on the row to see where the claim came from. If the link no longer loads or no longer mentions the code, send it in on the [contact page](/contact/) and the row gets rechecked."
+        },
+        {
+          "title": "Look at the count, not the promise",
+          "body": "The list holds 0 confirmed rows on 22 December 2026, and that number only changes when a source shows the game accepting a code."
+        }
+      ]
+    },
+    {
+      "id": "back-to-codes",
+      "title": "Back to the code table",
+      "body": "Filter the table by status, read each row's status and last-checked date, and follow its source link before you paste anything. [Back to the code table](#codes-table)."
+    },
+    {
       "id": "sources",
       "title": "Sources on this page",
       "body": "The row above rests on the game's public listing and nothing further, and each source was read on the date printed beside it.",

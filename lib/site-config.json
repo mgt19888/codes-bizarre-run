@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:dc75f3a5cbcb1dbf95a903934771e8f38a2eeb4bfeb38b45d9548d62d24f9dfa",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-24"
     },
     {
       "path": "/a-bizarre-run/",
@@ -1045,5 +1045,6 @@
       ]
     }
   ],
-  "footerNote": "Codes Bizarre Run is an unofficial fan reference, not affiliated with, endorsed by or sponsored by A Bizarre Run, its developer or Roblox. Every row carries a status, a last-checked date and a source you can open."
+  "footerNote": "Codes Bizarre Run is an unofficial fan reference, not affiliated with, endorsed by or sponsored by A Bizarre Run, its developer or Roblox. Every row carries a status, a last-checked date and a source you can open.",
+  "attribution": false
 }
