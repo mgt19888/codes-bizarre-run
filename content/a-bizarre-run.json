@@ -85,7 +85,7 @@
     {
       "id": "how-a-row-is-verified",
       "title": "How a row is verified",
-      "body": "A row earns a status only when the code has been opened in the live game on a dated check, and the claim is the status, the last-checked date and the source link, nothing more. This is what keeps a borrowed code from sitting on the list as if it worked.",
+      "body": "A row earns a status only when the code has been opened in the live game on a dated check, and the claim is the status, the last-checked date and the source link, nothing more. This is what keeps a borrowed code from sitting on the list as if it worked. Last full check: 2026-12-22. Source opened: the Roblox games API listing at https://games.roblox.com/v1/games?universeIds=9867225552. Result: no code text accepted in the live game, so the single row reads Unconfirmed, and anyone can open the same link and repeat the check.",
       "steps": [
         {
           "title": "Make the row local",
@@ -106,42 +106,9 @@
       ]
     },
     {
-      "id": "status-labels",
-      "title": "What the three status labels mean",
-      "body": "Every row carries one of three labels, and a label can also change without the code being opened in the live game: a Working label not re-checked within 7 days drops back to Unconfirmed.",
-      "items": [
-        {
-          "title": "Working",
-          "body": "Seen accepted by the game on the last-checked date, and only while that check is under 7 days old."
-        },
-        {
-          "title": "Expired",
-          "body": "The game rejected it on the check; the row keeps the reason so you can tell a missed code from a closed event."
-        },
-        {
-          "title": "Unconfirmed",
-          "body": "No source shows it working — equal to missing, not a hint, so treat it as unavailable."
-        }
-      ]
-    },
-    {
-      "id": "redeem-steps",
-      "title": "How to redeem a code",
-      "body": "Codes go in through the game's own menu, with the button names the official listing uses. Three taps and you are done.",
-      "steps": [
-        {
-          "title": "Open the menu",
-          "body": "Start A Bizarre Run, open the in-game menu button, then tap Redemption. Codes are entered there and nowhere else."
-        },
-        {
-          "title": "Paste the code",
-          "body": "Paste the code text, mind the capitals, and confirm. The game answers Accepted or refuses it."
-        },
-        {
-          "title": "Read the reward",
-          "body": "Read what the game hands over. That reward is the only thing that settles what a code gives."
-        }
-      ]
+      "id": "status-and-redeem",
+      "title": "Where the status labels and redeem steps live",
+      "body": "This page keeps only what is its own. The three status labels and the redeem steps are defined once, beside the code list: read [what each code status means](/#status-legend) and [redeem steps in the game](/#redeem-steps) there. To filter the code list by status, go back to the [code list](/#codes-table) and pick a status in the menu — Unconfirmed, the only status on the list as of 2026-12-22, narrows the table to that one row."
     },
     {
       "id": "stands",
@@ -194,14 +161,6 @@
     {
       "question": "What is the 500K likes code?",
       "answer": "The game's own description reads \"500K LIKES FOR A NEW CODE!\", which promises a code when the like count passes that mark. It does not name the code or the reward, so neither is written here."
-    },
-    {
-      "question": "How do I redeem a code in A Bizarre Run?",
-      "answer": "Open the game, tap the in-game menu button, tap Redemption, paste the code exactly with capitals as written, and confirm. The game answers Accepted or refuses it. The reward it then shows is the only confirmation of what the code gives."
-    },
-    {
-      "question": "Why does a code say Expired?",
-      "answer": "Expired means the game rejected the code on the date it was checked. The row keeps that date and the reason so you can tell a code you missed from one whose event has closed. Only an accepted check, under 7 days old, earns Working."
     },
     {
       "question": "Is there a Stand tier list here?",
@@ -283,22 +242,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The game's own description reads \"500K LIKES FOR A NEW CODE!\", which promises a code when the like count passes that mark. It does not name the code or the reward, so neither is written here."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I redeem a code in A Bizarre Run?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Open the game, tap the in-game menu button, tap Redemption, paste the code exactly with capitals as written, and confirm. The game answers Accepted or refuses it. The reward it then shows is the only confirmation of what the code gives."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why does a code say Expired?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Expired means the game rejected the code on the date it was checked. The row keeps that date and the reason so you can tell a code you missed from one whose event has closed. Only an accepted check, under 7 days old, earns Working."
             }
           },
           {
