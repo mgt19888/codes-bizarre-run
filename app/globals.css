@@ -72,7 +72,7 @@
   --accent-line: rgba(255, 208, 40, 0.55);
   --secondary-soft: rgba(27, 54, 160, 0.4);
   --secondary-line: rgba(246, 241, 228, 0.3);
-  --measure: 74ch;
+  --measure: 86ch;
   --box: #0B1538;
   --box-alt: #1B36A0;
   --motion: 160ms ease;
@@ -109,7 +109,7 @@ img {
 }
 
 .page-main {
-  padding-bottom: clamp(48px, 7vw, 88px);
+  padding-bottom: clamp(28px, 3.5vw, 44px);
 }
 
 /* ---------- skip link ---------- */
@@ -240,8 +240,8 @@ img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
-  padding-top: clamp(20px, 3vw, 36px);
+  gap: 12px;
+  padding-top: clamp(14px, 2vw, 24px);
   padding-bottom: clamp(8px, 1.5vw, 16px);
   text-align: center;
 }
@@ -546,8 +546,10 @@ img {
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 6px;
-  max-width: var(--measure);
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 6px 24px;
+  width: 100%;
+  max-width: 1040px;
   justify-self: center;
   text-align: left;
 }
@@ -564,11 +566,11 @@ img {
   font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   line-height: 1.6;
   color: rgba(246, 241, 228, 0.94);
-  max-width: 68ch;
+  max-width: var(--measure);
 }
 
 .home-lead {
-  padding-top: clamp(20px, 3vw, 32px);
+  padding-top: clamp(12px, 2vw, 20px);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -576,7 +578,7 @@ img {
 }
 
 .page-section {
-  padding-block: clamp(30px, 4.5vw, 52px);
+  padding-block: clamp(8px, 1vw, 12px);
 }
 
 .page-section h2,
@@ -597,6 +599,13 @@ img {
   align-items: start;
 }
 
+/* A section whose aside holds only its heading puts the heading above the
+   body, so the body uses the desktop column instead of a narrow one. */
+.section-grid:not(:has(.section-figure)) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
 .section-grid > div:first-child h2 {
   margin: 0;
   font-size: clamp(1.7rem, 3vw, 2.4rem);
@@ -607,7 +616,7 @@ img {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
 }
 
 .section-aside .section-figure {
@@ -618,7 +627,7 @@ img {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 10px;
 }
 
 .prose {
@@ -628,7 +637,7 @@ img {
 .prose p {
   margin: 0 0 1em;
   max-width: var(--measure);
-  line-height: 1.68;
+  line-height: 1.6;
 }
 
 .prose p:last-child {
@@ -665,15 +674,15 @@ img {
 .point-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
+  gap: 8px;
 }
 
 .point-card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 4px;
   min-width: 0;
-  padding: 18px;
+  padding: 10px;
   border-radius: 12px;
   background: var(--surface);
 }
@@ -688,7 +697,7 @@ img {
 .point-card p {
   margin: 0;
   font-size: 0.95rem;
-  line-height: 1.6;
+  line-height: 1.5;
   color: rgba(246, 241, 228, 0.85);
 }
 
@@ -719,10 +728,9 @@ img {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  max-width: var(--measure);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 8px 20px;
   counter-reset: step;
 }
 
@@ -750,19 +758,21 @@ img {
 }
 
 .steps h3 {
-  margin: 2px 0 4px;
+  margin: 0 0 3px;
   font-size: 1.05rem;
+  line-height: 1.35;
   font-weight: 700;
 }
 
 .steps p {
   margin: 0;
+  line-height: 1.55;
   color: rgba(246, 241, 228, 0.85);
 }
 
 .section-figure,
 .guide-figure {
-  margin: 8px 0 0;
+  margin: 4px 0 0;
   max-width: 100%;
 }
 
@@ -796,8 +806,8 @@ img {
 .faq-block {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding-block: clamp(30px, 4.5vw, 52px);
+  gap: 12px;
+  padding-block: clamp(12px, 1.5vw, 18px);
 }
 
 .faq-block h2 {
@@ -807,10 +817,10 @@ img {
 }
 
 .faq-list {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  align-items: start;
   gap: 10px;
-  max-width: 880px;
 }
 
 .faq-item {
@@ -873,7 +883,7 @@ img {
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  padding-block: clamp(28px, 4vw, 44px);
+  padding-block: clamp(10px, 1.5vw, 18px);
   text-align: center;
 }
 
@@ -1151,13 +1161,13 @@ img {
 /* ---------- footer ---------- */
 .site-footer {
   background: var(--surface);
-  padding-block: clamp(32px, 5vw, 52px) 28px;
+  padding-block: clamp(18px, 2.5vw, 26px) 16px;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 24px 32px;
+  gap: 18px 32px;
 }
 
 .footer-group h2 {
