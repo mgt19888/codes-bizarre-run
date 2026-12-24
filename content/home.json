@@ -233,7 +233,7 @@
         },
         {
           "title": "Look at the count, not the promise",
-          "body": "The list holds 0 confirmed rows on 22 December 2026, and that number only changes when a source shows the game accepting a code."
+          "body": "The count on the table only moves when a source shows the game accepting a code, so treat a low number as the honest answer rather than a gap."
         }
       ]
     },
@@ -297,11 +297,11 @@
   "faq": [
     {
       "question": "Are there working codes for A Bizarre Run right now?",
-      "answer": "Not one is confirmed. The list holds a single row and it reads Unconfirmed, so the confirmed count is 0 as of 22 December 2026. Working codes are added the day a source shows the game accepting them, and not before."
+      "answer": "Not one is confirmed. Any code that does work will be listed on the home table with the date it was rechecked, so check the Code column there before you type anything."
     },
     {
       "question": "Why do you publish no code text?",
-      "answer": "Because no source in this run shows one accepted by the live game. Publishing an untried code is the same as publishing a wrong code: an untried code is Unconfirmed on arrival because no source shows it working, while the 7-day rule only limits how long a Working check remains current."
+      "answer": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust. The 7-day rule only limits how long a Working check remains current."
     },
     {
       "question": "When will the next code drop?",
@@ -357,7 +357,7 @@
             "name": "Are there working codes for A Bizarre Run right now?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not one is confirmed. The list holds a single row and it reads Unconfirmed, so the confirmed count is 0 as of 22 December 2026. Working codes are added the day a source shows the game accepting them, and not before."
+              "text": "Not one is confirmed. Any code that does work will be listed on the home table with the date it was rechecked, so check the Code column there before you type anything."
             }
           },
           {
@@ -365,7 +365,7 @@
             "name": "Why do you publish no code text?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Because no source in this run shows one accepted by the live game. Publishing an untried code is the same as publishing a wrong code: an untried code is Unconfirmed on arrival because no source shows it working, while the 7-day rule only limits how long a Working check remains current."
+              "text": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust. The 7-day rule only limits how long a Working check remains current."
             }
           },
           {

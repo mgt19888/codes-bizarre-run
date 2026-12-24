@@ -106,9 +106,42 @@
       ]
     },
     {
-      "id": "status-and-redeem",
-      "title": "Where the status labels and redeem steps live",
-      "body": "This page keeps only what is its own. The three status labels and the redeem steps are defined once, beside the code list: read [what each code status means](/#status-legend) and [redeem steps in the game](/#redeem-steps) there. To filter the code list by status, go back to the [code list](/#codes-table) and pick a status in the menu — Unconfirmed, the only status on the list as of 2026-12-22, narrows the table to that one row."
+      "id": "status-labels",
+      "title": "What the three status labels mean",
+      "body": "Every row carries one of three labels, and a label can also change without the code being opened in the live game: a Working label not re-checked within 7 days drops back to Unconfirmed.",
+      "items": [
+        {
+          "title": "Working",
+          "body": "Seen accepted by the game on the last-checked date, and only while that check is under 7 days old."
+        },
+        {
+          "title": "Expired",
+          "body": "The game rejected it on the check; the row keeps the reason so you can tell a missed code from a closed event."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "No source shows it working — equal to missing, not a hint, so treat it as unavailable."
+        }
+      ]
+    },
+    {
+      "id": "redeem-steps",
+      "title": "How to redeem a code",
+      "body": "Codes go in through the game's own menu, with the button names the official listing uses. Three taps and you are done.",
+      "steps": [
+        {
+          "title": "Open the menu",
+          "body": "Start A Bizarre Run, open the in-game menu button, then tap Redemption. Codes are entered there and nowhere else."
+        },
+        {
+          "title": "Paste the code",
+          "body": "Paste the code text, mind the capitals, and confirm. The game answers Accepted or refuses it."
+        },
+        {
+          "title": "Read the reward",
+          "body": "Read what the game hands over. That reward is the only thing that settles what a code gives."
+        }
+      ]
     },
     {
       "id": "stands",
@@ -156,7 +189,7 @@
     },
     {
       "question": "Does A Bizarre Run have working codes right now?",
-      "answer": "Not one that this site can confirm. The list holds a single row reading Unconfirmed, last checked 2026-12-22, because no code text has been seen working in the live game. When a code is confirmed, the home list carries it with a date."
+      "answer": "Not one that this site can confirm. When a code is confirmed, the home list carries it with the date it was rechecked and a source link you can open."
     },
     {
       "question": "What is the 500K likes code?",
@@ -233,7 +266,7 @@
             "name": "Does A Bizarre Run have working codes right now?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not one that this site can confirm. The list holds a single row reading Unconfirmed, last checked 2026-12-22, because no code text has been seen working in the live game. When a code is confirmed, the home list carries it with a date."
+              "text": "Not one that this site can confirm. When a code is confirmed, the home list carries it with the date it was rechecked and a source link you can open."
             }
           },
           {
