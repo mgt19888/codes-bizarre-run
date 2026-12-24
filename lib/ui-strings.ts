@@ -82,7 +82,7 @@ const primary = {
   contactRequired: "Required",
 
   // Privacy / terms / cookies
-  backToCodes: "Back to the code list",
+  backToCodes: "Filter codes",
   updatedLabel: "Last updated",
 
   // Generic

@@ -100,12 +100,12 @@ export function HomePage({ content, config }: Props) {
           {rest.map((section: PageSection) => (
             <section className="page-section" id={section.id} key={section.id}>
               <div className="section-grid">
-                <div>
+                <div className="section-aside">
                   <h2>{section.title}</h2>
+                  <SectionFigure sectionId={section.id} />
                 </div>
                 <div className="section-body prose">
                   <SectionBody section={section} />
-                  <SectionFigure sectionId={section.id} />
                 </div>
               </div>
             </section>
