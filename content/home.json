@@ -31,7 +31,7 @@
         },
         {
           "title": "The official description names one future code",
-          "body": "The listing says \"500K LIKES FOR A NEW CODE!\". That is the developer's wording about a like milestone and it names no reward, so the site will not guess one or print a code for it early."
+          "body": "The [game's Roblox listing](https://www.roblox.com/games/108055619068945) says \"500K LIKES FOR A NEW CODE!\". That is the developer's wording about a like milestone and it names no reward, so the site will not guess one or print a code for it early."
         },
         {
           "title": "Rewards wait for the game to show them",
@@ -45,7 +45,7 @@
         },
         {
           "title": "Open the source link",
-          "body": "Follow the source link on a row to see where the claim came from, then come back. If the link no longer loads or no longer mentions the code, send it in on the [contact page](/contact/) and the row gets rechecked."
+          "body": "Follow the source link on a row to see where the claim came from, then come back."
         },
         {
           "title": "Copy the code text, capitals included",
@@ -89,7 +89,7 @@
     {
       "id": "status-legend",
       "title": "What each code status means",
-      "body": "Each row carries one of three labels and a label can also change without the code being opened in the live game: a Working label not rechecked within 7 days drops to the out-of-date status.",
+      "body": "Each row carries one of three labels and a label can change without the code being opened in the live game.",
       "items": [
         {
           "title": "Working",
@@ -116,13 +116,13 @@
         },
         {
           "title": "If the field ignores your paste",
-          "body": "Type the characters by hand rather than pasting and keep the capitals the row uses. A code written in lower case is refused the same as a wrong code."
+          "body": "Type the characters by hand rather than pasting and keep the capitals the row uses."
         }
       ],
       "steps": [
         {
           "title": "Open the game menu",
-          "body": "Start A Bizarre Run and open the in-game menu, then tap Redemption. That menu is the only place code redemption happens."
+          "body": "Start A Bizarre Run and open the in-game menu, then tap Redemption."
         },
         {
           "title": "Paste the code and confirm",
@@ -145,30 +145,26 @@
         },
         {
           "title": "Open the Redemption menu in the game",
-          "body": "Start A Bizarre Run, open the in-game menu and tap Redemption. That menu is the only place a code is entered, and no third-party page needs your Roblox account."
+          "body": "Start A Bizarre Run, open the in-game menu and tap Redemption."
         },
         {
           "title": "Come back when a row stops reading Unconfirmed",
-          "body": "Once a confirmed code is listed, copy the code text exactly as the row prints it, capitals included, and paste it into that same field."
+          "body": "Once a confirmed code is listed, the row carries its text and its last-checked date, so check that date before you paste."
         }
       ]
     },
     {
       "id": "redeem-field",
       "title": "What the Redemption field takes: typed, pasted, spaces, capitals",
-      "body": "The field is a plain text box inside the game's Redemption menu. It takes the code text exactly as the row prints it — capitals included, no extra spaces — and it is the game, not this page, that answers Accepted or refuses it.",
+      "body": "The field is a plain text box inside the game's Redemption menu, and it is the game, not this page, that answers Accepted or refuses it.",
       "items": [
         {
           "title": "Capitals matter",
-          "body": "A code written in lower case is refused the same as a wrong code, so keep the capitals the row uses."
+          "body": "A code written in lower case is refused the same as a wrong code."
         },
         {
           "title": "Spaces and stray characters",
           "body": "Take the code text only, with no leading or trailing space and no punctuation. Extra spaces make the entry a different string."
-        },
-        {
-          "title": "If the field ignores your paste",
-          "body": "Type the characters by hand rather than pasting. Nothing here or in the game asks for a password or a login code."
         }
       ]
     },
@@ -202,7 +198,7 @@
       "items": [
         {
           "title": "Status: Working",
-          "body": "The game accepted the code on the last checked date. The label is not kept on trust: a Working row not rechecked within 7 days drops to the out-of-date status."
+          "body": "Working is the only label that tells you a code is worth typing right now; Unconfirmed and Expired both tell you to leave it alone."
         },
         {
           "title": "What it gives",
@@ -210,7 +206,7 @@
         },
         {
           "title": "Last checked",
-          "body": "The date the code was opened in the live game, printed on the row and read against the 7-day rule."
+          "body": "The date the code was opened in the live game, printed on the row so you can see how old the check is."
         },
         {
           "title": "Source",
@@ -224,12 +220,12 @@
       "body": "Every row carries the date it was last rechecked, and that date is the only thing that says whether the row is still current. The whole list was last checked on 2026-12-22, and [what each code status means](#status-legend) is defined once, beside the table.",
       "items": [
         {
-          "title": "More than 7 days old? Treat it as unavailable",
-          "body": "A Working label not rechecked within 7 days drops back to the out-of-date status, so check the date before trusting a row."
+          "title": "A stale date? Treat the row as unavailable",
+          "body": "A Working label only holds while the check behind it is current, so read the date on the row before trusting it."
         },
         {
           "title": "Check the source link too",
-          "body": "Open the source on the row to see where the claim came from. If the link no longer loads or no longer mentions the code, send it in on the [contact page](/contact/) and the row gets rechecked."
+          "body": "The source link sits beside the date it backs, so a row can be confirmed from the game's own listing before you type its code."
         },
         {
           "title": "Look at the count, not the promise",
@@ -240,16 +236,16 @@
     {
       "id": "back-to-codes",
       "title": "Back to the code table",
-      "body": "Filter the table by status, read each row's status and last-checked date, and follow its source link before you paste anything. [Back to the code table](#codes-table)."
+      "body": "This codes bizarre run list is short on purpose: filter the table by status, read each row's status and last-checked date, and follow its source link before you paste anything. [Back to the code table](#codes-table)."
     },
     {
       "id": "sources",
       "title": "Sources on this page",
-      "body": "The row above rests on the game's public listing and nothing further, and each source was read on the date printed beside it.",
+      "body": "The codes bizarre run list above rests on the game's public listing and nothing further, and each source was read on the date printed beside it.",
       "items": [
         {
           "title": "Roblox game listing",
-          "body": "The public listing for A Bizarre Run supplies the like milestone quote and the in-game button names used in the redeem steps. It was read on 22 December 2026."
+          "body": "The [public listing for A Bizarre Run](https://games.roblox.com/v1/games?universeIds=9867225552) supplies the like milestone quote and the in-game button names used in the redeem steps. It was read on 22 December 2026."
         },
         {
           "title": "Confirmed rows: still 0",
@@ -301,15 +297,15 @@
     },
     {
       "question": "Why do you publish no code text?",
-      "answer": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust. The 7-day rule only limits how long a Working check remains current."
+      "answer": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust."
     },
     {
       "question": "When will the next code drop?",
-      "answer": "The official description ties a code to a like milestone, and the like count moves on its own schedule. Watch the date at the top of the list: it is the moment the rows were last rechecked, so a row whose date is more than 7 days old is already out of date."
+      "answer": "The official description ties a code to a like milestone, and the like count moves on its own schedule. Watch the date at the top of the list: it is the moment the rows were last rechecked, so read that date before you trust a row."
     },
     {
       "question": "A code worked in the game for me — what now?",
-      "answer": "Send it through the form on the [contact page](/contact/) and include the code text and the reward the game showed you. It goes up as Working with the date it is rechecked, and drops to the out-of-date status if nobody rechecks it inside 7 days."
+      "answer": "Send it through the form on the [contact page](/contact/) and include the code text and the reward the game showed you. It goes up as Working with the date it is rechecked, and drops to the out-of-date status if nobody rechecks it."
     },
     {
       "question": "Do I need a separate login or password to redeem?",
@@ -365,7 +361,7 @@
             "name": "Why do you publish no code text?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust. The 7-day rule only limits how long a Working check remains current."
+              "text": "Publishing an untried code is the same as publishing a wrong code, so this list never prints one on trust."
             }
           },
           {
@@ -373,7 +369,7 @@
             "name": "When will the next code drop?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The official description ties a code to a like milestone, and the like count moves on its own schedule. Watch the date at the top of the list: it is the moment the rows were last rechecked, so a row whose date is more than 7 days old is already out of date."
+              "text": "The official description ties a code to a like milestone, and the like count moves on its own schedule. Watch the date at the top of the list: it is the moment the rows were last rechecked, so read that date before you trust a row."
             }
           },
           {
@@ -381,7 +377,7 @@
             "name": "A code worked in the game for me — what now?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Send it through the form on the contact page and include the code text and the reward the game showed you. It goes up as Working with the date it is rechecked, and drops to the out-of-date status if nobody rechecks it inside 7 days."
+              "text": "Send it through the form on the contact page and include the code text and the reward the game showed you. It goes up as Working with the date it is rechecked, and drops to the out-of-date status if nobody rechecks it."
             }
           },
           {

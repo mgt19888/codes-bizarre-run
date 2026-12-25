@@ -159,6 +159,24 @@ export function CodesTableTool({
                             </td>
                           );
                         }
+                        const isSourceCell =
+                          Boolean(row.sourceUrl) &&
+                          cellIndex === (row.cells?.length ?? 0) - 1 &&
+                          /^source$/i.test(label.trim()) &&
+                          !/\]\(https?:\/\//.test(cell);
+                        if (isSourceCell) {
+                          return (
+                            <td key={cellIndex} data-label={label}>
+                              <a
+                                href={row.sourceUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {renderInline(cell)}
+                              </a>
+                            </td>
+                          );
+                        }
                         return (
                           <td key={cellIndex} data-label={label}>
                             <span>{renderInline(cell)}</span>

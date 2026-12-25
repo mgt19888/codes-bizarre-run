@@ -2,7 +2,7 @@
   "title": "A Bizarre Run Update 3 Codes: Status & Checked Rows",
   "description": "Does update 3 still hold a working code? See what the live A Bizarre Run list holds today, when each row was last checked and where its source is.",
   "h1": "Update 3 Codes for A Bizarre Run: What the Live List Says",
-  "heroText": "Update 3 is a past build: the game's own listing now calls the current build A Bizarre Run (UPD 6), so nothing here is carried forward from update 3 as if it still worked. The live list is the place to check the rows that exist today. Open it and read the status column before you paste anything into the game.",
+  "heroText": "Update 3 is a past build: the game's own [Roblox listing](https://www.roblox.com/games/108055619068945) now calls the current build A Bizarre Run (UPD 6), so nothing here is carried forward from update 3 as if it still worked. The live list is the place to check the rows that exist today. Open it and read the status column before you paste anything into the game.",
   "ctas": [
     {
       "label": "See the full code list",
@@ -14,7 +14,7 @@
     {
       "id": "update-3-is-a-past-build",
       "title": "Update 3 is a past build",
-      "body": "The game's own Roblox listing now calls the current build A Bizarre Run (UPD 6). That makes update 3 an older build, so an update 3 code is not treated here as something that still works. For what the game is and which build is live, the [A Bizarre Run game guide](/a-bizarre-run/) keeps that check in one place.",
+      "body": "Update 3 is an older build, so an update 3 code is not treated here as something that still works. For what the game is and which build is live, the [A Bizarre Run game guide](/a-bizarre-run/) keeps that check in one place.",
       "items": [
         {
           "title": "What changed",
@@ -33,7 +33,7 @@
     {
       "id": "state-of-the-list-today",
       "title": "State of the list today",
-      "body": "The live list holds a single row. It is marked Unconfirmed and was last checked on 22 December 2026. That is 0 confirmed codes right now.",
+      "body": "The live list holds a single row. It is marked Unconfirmed and was last checked on 22 December 2026 against the [Roblox games listing](https://games.roblox.com/v1/games?universeIds=9867225552). That is 0 confirmed codes right now.",
       "items": [
         {
           "title": "What the row means",
@@ -60,7 +60,7 @@
       "items": [
         {
           "title": "Status first",
-          "body": "Read the status column on a row before you copy or type anything. A status is the site's dated answer about whether the game accepted that code."
+          "body": "A status is the site's dated answer about whether the game accepted that code."
         },
         {
           "title": "Code text second",
@@ -68,7 +68,7 @@
         },
         {
           "title": "Source third",
-          "body": "Open the source link on the row if you want to see the page the claim was read from."
+          "body": "Every figure on this page can be checked on the [game's public listing](https://games.roblox.com/v1/games?universeIds=9867225552), and the row on the [full code list](/) carries the same link."
         },
         {
           "title": "Date last",
@@ -79,7 +79,7 @@
     {
       "id": "how-a-code-reaches-the-list",
       "title": "How an update 3 code could reach the list",
-      "body": "An update 3 code reaches the list only when a source shows it accepted in the live game. A rumoured code can wait on the list as Unconfirmed until the game answers it, but it is not promoted on the strength of a post alone. Every row carries three things only: code status, last checked date and an openable source link.",
+      "body": "Every row carries three things only: code status, last checked date and an openable source link. The worked example below shows those three fields being filled from one claim, and what each field reads when the game's answer goes the other way.",
       "items": [
         {
           "title": "Worked example — input",
@@ -91,7 +91,7 @@
         },
         {
           "title": "Worked example — checked output",
-          "body": "If the game accepts the code, the row can carry Working with that date and the source link. If no source shows it accepted, the row stays Unconfirmed. If the game rejects it, the row moves to Expired with the date and reason beside it."
+          "body": "If the game accepts the code, the row carries Working with that date and the source link. If the game rejects it, the row moves to Expired with the date and reason beside it. A code the game has not answered either way carries Unconfirmed."
         },
         {
           "title": "Why three fields only",
@@ -99,14 +99,14 @@
         },
         {
           "title": "What this page will not do",
-          "body": "It will not print an update 3 code from a rumour, a video or another game. No rumoured code is printed here."
+          "body": "It will not print an update 3 code from a rumour, a video or another game."
         }
       ]
     },
     {
       "id": "like-milestone",
       "title": "The like milestone does not name a code",
-      "body": "The game's official description reads \"500K LIKES FOR A NEW CODE!\". That is a promise tied to a like milestone, and it names no reward in advance.",
+      "body": "The game's [official description](https://www.roblox.com/games/108055619068945) reads \"500K LIKES FOR A NEW CODE!\". That is a promise tied to a like milestone, and it names no reward in advance.",
       "items": [
         {
           "title": "What it is",
