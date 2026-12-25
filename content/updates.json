@@ -72,7 +72,7 @@
         },
         {
           "title": "Date last",
-          "body": "Check the last-checked date against the 7-day rule below before you trust a Working label."
+          "body": "Check the last-checked date before you trust a Working label."
         }
       ]
     },
@@ -144,7 +144,7 @@
     {
       "id": "seven-day-rule-and-next-steps",
       "title": "The date matters as much as the label",
-      "body": "The last-checked date matters as much as the label because a Working label has a shelf life: if it is not rechecked within 7 days it drops to the out-of-date status. That is why this page points you back to the [full code list](/) and the [A Bizarre Run game guide](/a-bizarre-run/) rather than freezing a status here.",
+      "body": "The last-checked date matters as much as the label because a Working label has a shelf life: the [full code list](/) states how long a label is held before it drops back, which is why this page points you back to it and the [A Bizarre Run game guide](/a-bizarre-run/) rather than freezing a status here.",
       "items": [
         {
           "title": "Compare the date",

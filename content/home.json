@@ -89,7 +89,7 @@
     {
       "id": "status-legend",
       "title": "What each code status means",
-      "body": "Each row carries one of three labels and a label can change without the code being opened in the live game.",
+      "body": "Each codes bizarre run row carries one of three labels and a label can change without the code being opened in the live game.",
       "items": [
         {
           "title": "Working",
@@ -113,10 +113,6 @@
         {
           "title": "No password at the Redemption menu",
           "body": "Redemption runs on the Roblox account you are already playing on. Nothing here or in the game asks for a password or a login code."
-        },
-        {
-          "title": "If the field ignores your paste",
-          "body": "Type the characters by hand rather than pasting and keep the capitals the row uses."
         }
       ],
       "steps": [
@@ -125,8 +121,8 @@
           "body": "Start A Bizarre Run and open the in-game menu, then tap Redemption."
         },
         {
-          "title": "Paste the code and confirm",
-          "body": "Paste the code text exactly as the row prints it, capitals included, then confirm. The game answers Accepted or refuses it."
+          "title": "Enter the code and confirm",
+          "body": "Enter the code text exactly as the row prints it, then confirm. The game answers Accepted or refuses it."
         },
         {
           "title": "Read the reward",
@@ -137,7 +133,7 @@
     {
       "id": "redeem-today",
       "title": "Redeeming with the list as it stands today",
-      "body": "Today the list holds one row and it reads Unconfirmed, so there is no code text on this page to type into the game. Redeeming works the same way it always does: read the row first, then open A Bizarre Run's own Redemption menu.",
+      "body": "Today the list holds one row and it reads Unconfirmed, so there is no code text on this page to type into the game. Redeeming works the same way it always does: read the row first, then open A Bizarre Run's own Redemption menu in the [game's Roblox listing](https://www.roblox.com/games/108055619068945).",
       "steps": [
         {
           "title": "Look at the Code column first",
@@ -160,7 +156,7 @@
       "items": [
         {
           "title": "Capitals matter",
-          "body": "A code written in lower case is refused the same as a wrong code."
+          "body": "A code written in lower case is refused the same as a wrong code: type the characters by hand rather than pasting and keep the capitals the row uses."
         },
         {
           "title": "Spaces and stray characters",
@@ -194,7 +190,7 @@
     {
       "id": "working-row-preview",
       "title": "What a Working row will look like once one is confirmed",
-      "body": "No row is Working as of 2026-12-22. When a source shows the game accepting a code, the row changes shape like this, and the same three things are what you read before pasting:",
+      "body": "No row in the codes bizarre run table is Working as of 2026-12-22. When a source shows the game accepting a code, the row changes shape like this, and the same three things are what you read before pasting:",
       "items": [
         {
           "title": "Status: Working",
@@ -217,7 +213,7 @@
     {
       "id": "read-last-checked",
       "title": "Read the Last checked column before you paste",
-      "body": "Every row carries the date it was last rechecked, and that date is the only thing that says whether the row is still current. The whole list was last checked on 2026-12-22, and [what each code status means](#status-legend) is defined once, beside the table.",
+      "body": "Every codes bizarre run row carries the date it was last rechecked, and that date is the only thing that says whether the row is still current. The whole list was last checked on 2026-12-22, and [what each code status means](#status-legend) is defined once, beside the table. The like count the list tracks is printed on the [game's Roblox page](https://www.roblox.com/games/108055619068945), so you can check it at the source.",
       "items": [
         {
           "title": "A stale date? Treat the row as unavailable",

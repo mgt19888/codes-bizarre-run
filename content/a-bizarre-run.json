@@ -96,10 +96,6 @@
           "body": "Type the code text in a live server and note the date. What the game answers on that date is the whole record."
         },
         {
-          "title": "Apply the 7-day rule",
-          "body": "A Working label is on a shelf life. Anything not re-checked within 7 days drops back to Unconfirmed rather than resting on trust."
-        },
-        {
           "title": "Log the drop",
           "body": "A code the game rejects moves to Expired, with the date and the reason kept beside it so a missed code reads differently from a closed one."
         }
@@ -108,11 +104,11 @@
     {
       "id": "status-labels",
       "title": "What the three status labels mean",
-      "body": "Every row carries one of three labels, and a label can also change without the code being opened in the live game: a Working label not re-checked within 7 days drops back to Unconfirmed.",
+      "body": "Every row carries one of three labels, and a label can also change without the code being opened in the live game: the [code list](/) states beside its table how long a Working label is held before it drops back.",
       "items": [
         {
           "title": "Working",
-          "body": "Seen accepted by the game on the last-checked date, and only while that check is under 7 days old."
+          "body": "Seen accepted by the game on the last-checked date."
         },
         {
           "title": "Expired",
@@ -134,8 +130,8 @@
           "body": "Start A Bizarre Run, open the in-game menu button, then tap Redemption. Codes are entered there and nowhere else."
         },
         {
-          "title": "Paste the code",
-          "body": "Paste the code text, mind the capitals, and confirm. The game answers Accepted or refuses it."
+          "title": "Enter the code",
+          "body": "Enter the code text as the list prints it, capitals included, and confirm. The game answers Accepted or refuses it."
         },
         {
           "title": "Read the reward",
@@ -185,7 +181,7 @@
   "faq": [
     {
       "question": "What is A Bizarre Run?",
-      "answer": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. Its listing read on 2026-12-22 showed 93,668,433 visits, about 2,490 players in the game at that moment and 240,616 favourites. The current build is labelled A Bizarre Run (UPD 6)."
+      "answer": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. The current build is labelled A Bizarre Run (UPD 6)."
     },
     {
       "question": "Does A Bizarre Run have working codes right now?",
@@ -258,7 +254,7 @@
             "name": "What is A Bizarre Run?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. Its listing read on 2026-12-22 showed 93,668,433 visits, about 2,490 players in the game at that moment and 240,616 favourites. The current build is labelled A Bizarre Run (UPD 6)."
+              "text": "A Bizarre Run is a Roblox game built around Stands — the summoned partners each round runs on. The current build is labelled A Bizarre Run (UPD 6)."
             }
           },
           {
