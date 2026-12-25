@@ -183,6 +183,17 @@
       "copyContractRef": "copy:1144972a97b61b2c2122a63074908cda65c5a165656bd8e6638cbe2bba7a195b",
       "verdict": "not_applicable",
       "lastModified": "2026-12-22"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "A Bizarre Run Update 3 Codes: Status & Checked Rows",
+      "description": "Does update 3 still hold a working code? See what the live A Bizarre Run list holds today, when each row was last checked and where its source is.",
+      "index": true,
+      "navLabel": "Updates",
+      "lastModified": "2026-12-25",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
@@ -193,6 +204,10 @@
     {
       "label": "A Bizarre Run",
       "href": "/a-bizarre-run/"
+    },
+    {
+      "label": "Updates",
+      "href": "/updates/"
     }
   ],
   "navGroups": [],
@@ -1015,6 +1030,10 @@
         {
           "label": "A Bizarre Run",
           "href": "/a-bizarre-run/"
+        },
+        {
+          "label": "Updates",
+          "href": "/updates/"
         }
       ]
     },

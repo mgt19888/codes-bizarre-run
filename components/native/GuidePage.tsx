@@ -72,14 +72,19 @@ function SectionFigure({ sectionId }: { sectionId: string }) {
   return null;
 }
 
-export function GuidePage({ content, config }: Props) {
+export function GuidePage({ route, content, config }: Props) {
+  const routePath = route?.path
+    ? route.path.endsWith("/")
+      ? route.path
+      : `${route.path}/`
+    : "/a-bizarre-run/";
   const t = uiStringsFor(config.language || "en");
   const sections = content.sections ?? [];
   const primaryCta = content.ctas?.[0];
 
   return (
     <>
-      <SiteHeader config={config} currentPath="/a-bizarre-run/" />
+      <SiteHeader config={config} currentPath={routePath} />
       <main id="main" className="page-main">
         <div className="wrap">
           <section className="guide-hero" aria-labelledby="guide-title">
@@ -154,7 +159,7 @@ export function GuidePage({ content, config }: Props) {
           </div>
         </div>
       </main>
-      <SiteFooter config={config} currentPath="/a-bizarre-run/" />
+      <SiteFooter config={config} currentPath={routePath} />
     </>
   );
 }
